@@ -22,7 +22,7 @@ So we went through the free plan one limit at a time, until each one said no. Be
 
 The limits are also on Zoho's [feature list by edition](https://www.zoho.com/crm/complete-feature-list.html). Read that page again before you plan around any of this, because plans change. The messages and the surprises further down are from our own screen.
 
-## The 5,000 records are not 5,000 customers
+## Zoho CRM free record limit: why 5,000 records is not 5,000 customers
 
 This is the limit people misread most. Go to **Setup**, then **Data Administration**, then **Storage**.
 
@@ -51,7 +51,7 @@ Three habits stretch it. Put the first details (size, budget, area) in the lead'
 
 The meter is not live. It shows when it last counted, so wait for the next count after a big import before you judge the number.
 
-## Do not press delete on Untouched Records yet
+## Zoho CRM storage and Untouched Records: what to check before deleting
 
 On the same page a yellow box offers to free some space. Click **Show** and it lists Recycle Bin, Junk and Untouched Records, each with a delete icon.
 
@@ -63,7 +63,7 @@ Untouched sounds like old and forgotten. Zoho describes it as no activity for 3 
 
 We left the icon alone. Zoho's page on [managing data storage](https://help.zoho.com/portal/en/kb/crm/manage-crm-data/storage-space/articles/manage-data-storage) says this clean-up removes records permanently. If you need space, filter the old lost leads yourself, export them, open the file to check the phone numbers, and only then delete. The recycle bin counts too, so the number drops only after it is emptied.
 
-## Custom fields are locked, so rename the ones you have
+## Custom fields in Zoho CRM free are locked: rename the default ones
 
 The form editor opens on the free plan and shows every field type. None of them can be dragged in.
 
@@ -77,7 +77,7 @@ Match the kind of field, not the name. Money needs a currency field, and a fixed
 
 There are two catches. The new name applies to every lead in the account, old ones included, so a salon's lead will also say School. And the rename covers Leads only. After conversion the old labels are back, and some values land on the company in place of the person. Try one lead all the way through before you enter fifty.
 
-## Five saved lists for each module, and some places are already taken
+## Custom view limit in Zoho CRM free: 5 lists, with 3 already used
 
 A saved list is what Zoho calls a custom view, such as “Pune enquiries” or “Class 10 students”. The free plan allows five in each module.
 
@@ -91,13 +91,13 @@ Zoho had put Junk Leads, Not Qualified Leads and Open Leads in our account on th
 
 So the real number for a new account may be two, not five. Open the three dots beside the list tabs and look under Created By Me before you plan your lists.
 
-### What to do when you need a sixth list
+### Use a filter in place of a sixth Zoho custom view
 
 - Click **Filter** above any list, choose the field and value, and apply it for that moment. It does not need a saved list.
 - Keep saved lists for questions you ask every day, like “open enquiries with no call yet”. A question you ask once a month can stay a filter.
 - If you never use one of the ready lists, edit it to show what you need. That uses no new place.
 
-## One website form for each module
+## Zoho CRM webform limit: 1 active form for Leads
 
 We already had a quote form running for Leads. We typed a name for a second one, for showroom visits, and pressed Create.
 
@@ -111,7 +111,7 @@ For most small businesses one form is enough if it asks the right question. In p
 
 The limit is per module, so Contacts can have its own form. That suits existing customers, for example a form to ask for a repeat order. We did not build that one.
 
-## Five running rules, and the message says it wrongly
+## Zoho CRM workflow rules limit: 5 active rules for each module
 
 Automation rules do small jobs for you, such as making a call task whenever a new lead arrives. Zoho's feature list gives 10 rules for each module, with 5 of them active.
 
@@ -123,13 +123,13 @@ We copied our lead rule until five were running for Leads. The sixth got this:
 
 Read it closely: “5 active rules per organisation”. That would mean five for the whole account. But a rule for Deals was running at the same time, so six were on in total. The limit we actually met was five for Leads alone, which agrees with the feature list. If you see this message, the other modules may still have room.
 
-### What a rule can do on the free plan
+### Workflow actions on Zoho CRM free: call tasks and staff alerts
 
 It can create a task or send an email alert to your own staff. Zoho's list says rule emails on this plan go only to CRM users, so do not count on a rule to write to customers. Changing a field, handing the lead to a certain person, or waiting some days before acting are marked as paid features on Zoho's list. These alerts are also capped at 50 for each user or 150 in a day, whichever is lower.
 
 Do not spend five rules on five versions of one job. Copying our rule was only a test, and it would have produced five call tasks for every new lead. We switched the copies off at once. One rule that runs for every new lead, plus a saved list to sort them, does more than five narrow rules.
 
-## Three users, but only two roles and two profiles
+## Zoho CRM free for 3 users, with only 2 roles and 2 profiles
 
 A role decides who sits above whom, and so whose records each person can see. A profile decides what a person may do, such as delete or export. The free plan comes with two of each, and both places are already filled.
 
@@ -141,7 +141,7 @@ The roles are CEO and Manager. The profiles are Administrator and Standard. Tryi
 
 For an owner with two staff this can work: the owner as Administrator, both staff on Standard. What you cannot do is make a third, tighter profile, for example for a part-time person who may add leads but must not export them. Settle that before you invite anyone.
 
-## Emails: 50 a day for each user, and your inbox stays outside
+## Zoho CRM free email limit: 50 a day and no connected inbox
 
 You can send an email from a lead on the free plan. Zoho's list puts it at 50 a day for each user and 150 for the whole account. We did not send 50 emails to test it.
 
@@ -149,7 +149,7 @@ Connecting your Gmail or other inbox, so that replies show inside the CRM, is no
 
 In practice, replies come to your normal inbox. After an important reply, paste the main line into the lead's note so that the story stays in one place.
 
-## Smaller limits worth knowing before you start
+## Import, export, report and file limits on Zoho CRM free
 
 We did not test these ourselves. They are from the same Zoho page.
 
@@ -160,7 +160,7 @@ We did not test these ourselves. They are from the same Zoho page.
 - **Reports:** the ready ones are there, but you cannot build your own.
 - **File space:** 1 GB for the account. Photos count here and not in the 5,000 records.
 
-## When it makes sense to pay for Zoho CRM
+## Zoho CRM Free or Standard: the limits that justify paying
 
 Running into a limit once is not a reason to pay. These are better signs:
 
@@ -177,17 +177,17 @@ We used our own Zoho CRM account on the India data centre, on 13 and 14 December
 
 We did not fill 5,000 records, invite other users, or send emails up to the daily limit. Where a number comes only from Zoho's page, the text says so.
 
-## Questions about the Zoho CRM free plan
+## Zoho CRM free plan questions: trial, records and deleted data
 
 ### Is Zoho CRM free forever, or only for a trial?
 
 There is a free plan for up to 3 users, apart from the trial. Our account opened on a 15-day Enterprise trial first, which has far more features. Do not build your setup around things you see in those days.
 
-### What happens when the 5,000 records are full?
+### What happens when the 5,000 Zoho CRM records are full?
 
 We have not reached it, and the Zoho page we read gives the number without saying what happens next. Look at the Storage page once a month, so that you never find out on a busy day.
 
-### Is the 5,000 limit for each user?
+### Is the 5,000 record limit for each Zoho user?
 
 No. Our Storage page shows one meter for the whole organisation, so three users share it.
 
@@ -195,6 +195,6 @@ No. Our Storage page shows one meter for the whole organisation, so three users 
 
 Yes. The menu under Data Administration has a page called **Remove sample data**. Read what it lists before you confirm. We have not used it in this account.
 
-### Which limit will a small shop reach first?
+### Which Zoho CRM free limit will a small shop reach first?
 
 For us it was the website form, and then the saved lists. Records come much later unless you import an old sheet or write many small notes.

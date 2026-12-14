@@ -54,7 +54,7 @@ For Ritika we accepted what Zoho offered and filled in only the closing date. Th
 
 For Sharvil, the third student, we followed all six steps. That deal came out as “Sharvil Phadke, Class 10 Science” with 2,150 in the amount.
 
-## Why the second student from one school lost two fields
+## Data lost in Zoho lead conversion when the account already exists
 
 Ayaan goes to the same school as Ritika. When we converted that enquiry, Zoho noticed that the account already existed and asked what to do.
 
@@ -68,7 +68,7 @@ The match depends on spelling. Sharvil's enquiry had the school as Saraswati Vid
 
 The same thing will happen with any business where several customers share a company, such as a caterer with three contacts in one office.
 
-## Notes, open tasks and finished tasks after lead conversion
+## Where notes, open tasks and closed tasks go after Zoho lead conversion
 
 This part went better than we expected. Nothing we had written or planned was lost.
 
@@ -118,7 +118,7 @@ There was Ayaan's 1,700, with Maths beside it. You can copy such values into a n
 
 The contact keeps a trail as well. Open its **Timeline** and you will see that it was created by converting a lead, with a **View Lead History** link. That is a list of events such as notes and tasks, so for field values the view above is the better place.
 
-## Should this enquiry be converted at all?
+## When to convert a lead in Zoho CRM, and when to leave it as a lead
 
 Convert when the person has said yes, or is close to it. For the tuition centre that means after the trial class, once the parent has agreed to the fee. Earlier than that, a lead is easier to live with: everything is on one page, under the names you chose.
 
@@ -126,29 +126,29 @@ If you keep only people and never use deals or accounts, you may not need to con
 
 Zoho also describes a Mass Convert option for many leads together. We could not find it in either of the Leads menus on our free account. Its help page says field mapping does not apply to mass conversion anyway, so for renamed fields one at a time is the safer way.
 
-## Questions about converting leads in Zoho CRM
+## Zoho CRM convert lead to contact: undo, deals and missing fields
 
-### Can I change a contact back to a lead?
+### Can I convert a contact back to a lead in Zoho CRM?
 
 No. Zoho's [leads FAQ](https://help.zoho.com/portal/en/kb/crm/faqs/sales-force-automation/lead-management/articles/faqs-on-leads-management) says a converted lead cannot be reverted. You would have to enter the person again in Leads. Try it first on one enquiry you typed in yourself.
 
-### Is the lead deleted when I convert it?
+### Is the lead deleted after conversion in Zoho CRM?
 
 It leaves the usual lists and its page no longer opens, yet it stays in the Converted Leads view with its original values. Add columns to that view to read them.
 
-### Do I have to create a deal?
+### Do I have to create a deal when converting a Zoho lead?
 
 No. The box is unticked when the page opens. Without a deal you get a contact and an account, and the notes sit on the contact. If there is a fee involved, though, the deal is the only one of the three with a proper amount field for it.
 
-### Why is the parent's name under Skype ID?
+### Why is the parent's name under Skype ID after conversion?
 
 Because that field was renamed only in Leads. The contact still has the original label. The name itself is safe.
 
-### What if the lead has no company?
+### Can I convert a Zoho lead with no company name?
 
 Company is compulsory on our Create Lead form, so every lead we converted had one, and we have no result to share for a blank one.
 
-## What we converted and what we left alone
+## How we tested lead conversion in Zoho CRM with student enquiries
 
 We did this on 14 December in a Zoho CRM account on the free edition, using enquiries we typed in for a tuition centre in Pune. Three were converted: one with a deal and no amount, one without a deal into an existing school, and one with the deal filled in properly. We compared each new record with the lead it came from. Two more were taken as far as the Convert Lead page for the pictures.
 
