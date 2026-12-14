@@ -54,11 +54,11 @@ Here is the trap. Zoya's number was saved as 020-5407 9152 on one lead and 02054
 
 We removed every line except Phone and searched again. Only one Zoya came back.
 
-The second lead has the same number without the dash, so it is missed.
+The dash and the space are enough to hide a repeat.
 
 This is how a repeat stays hidden when the name is also spelled differently, such as Zoya and Zoaya. Two ways around it:
 
-1. Change the condition beside Phone from **starts with** to **ends with**, and type only the last four digits. Numbers written as 5407 9152 and 54079152 both end in 9152.
+1. Change the condition beside Phone from **starts with** to **ends with**, and type only the last four digits. Both of Zoya's numbers end in 9152, so both leads match.
 2. Choose one way of writing numbers and use it everywhere. We suggest digits only, with the first zero, because nobody has to remember where the dash goes.
 
 ## Zoho CRM merge leads: choosing the fee, class and phone to keep
@@ -92,6 +92,8 @@ Before the last click, check two things. Is it truly the same person, or two stu
 
 To test this, we put one note on each copy of Om and one open task on the newer copy. Then we merged them, keeping the old parent name with the new fee and subject.
 
+Blue values were kept. The old subject and fee were dropped.
+
 Both notes and the open task are on the lead that stayed.
 
 | Item | Before the merge | On the lead that stayed |
@@ -123,7 +125,7 @@ Use the same filter to find numbers that lost their first zero. Choose **starts 
 
 Both tools are in the three dots menu above the Leads list. They work the same way: set a condition, click **Search**, tick leads, then act.
 
-Searching only lists the leads. Nothing is selected yet.
+Most old enquiries belong in the first two folders.
 
 We searched Mass Delete for one school and got three leads. Nothing is ticked at this stage and nothing is removed by searching. We stopped here, because all three were students we wanted to keep.
 
@@ -138,7 +140,7 @@ Take an export of the leads before any bulk delete. It is the simplest safety co
 
 Open **Setup**, then **Data Administration**, then **Recycle Bin**.
 
-The bin was empty a few minutes after our merge.
+A deleted lead can return. A merged copy cannot.
 
 The page states its own rules. Deleted records stay for 60 days and are then removed permanently. Only users with an administrator profile can delete records from the bin. Staff can restore their own records. Notes and attachments cannot be restored in bulk while the lead they belong to is still in the bin, so restore the lead first.
 
