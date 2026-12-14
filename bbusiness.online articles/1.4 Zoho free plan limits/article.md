@@ -83,7 +83,7 @@ A saved list is what Zoho calls a custom view, such as “Pune enquiries” or �
 
 We had made only one, so four more should have fitted. We got one more. The next try gave this message:
 
-![Zoho CRM message refusing a sixth custom view for Leads, shown over the Science Enquiries list form]()
+![Zoho CRM message refusing a sixth custom view for Leads, shown over the Science Enquiries list form](https://bbusiness.online/wp-content/uploads/2026/12/zoho-crm-free-plan-five-custom-views-limit.png)
 
 *Only two of the five were ours. Zoho had added the other three.*
 
@@ -101,7 +101,7 @@ So the real number for a new account may be two, not five. Open the three dots b
 
 We already had a quote form running for Leads. We typed a name for a second one, for showroom visits, and pressed Create.
 
-![Zoho CRM Webform limit reached message saying 1 active webform per module is allowed in the Free Edition]()
+![Zoho CRM Webform limit reached message saying 1 active webform per module is allowed in the Free Edition](https://bbusiness.online/wp-content/uploads/2026/12/zoho-crm-free-plan-webform-limit-reached.png)
 
 *The Tile Quote Request form behind the message is the one already running.*
 
@@ -117,7 +117,7 @@ Automation rules do small jobs for you, such as making a call task whenever a ne
 
 We copied our lead rule until five were running for Leads. The sixth got this:
 
-![Zoho CRM Limit reached message for a sixth Leads workflow rule, mentioning 5 active rules per organisation]()
+![Zoho CRM Limit reached message for a sixth Leads workflow rule, mentioning 5 active rules per organisation](https://bbusiness.online/wp-content/uploads/2026/12/zoho-crm-free-plan-five-active-workflow-rules.webp)
 
 *The message counts five for the organisation. Our account had six running.*
 
@@ -133,7 +133,7 @@ Do not spend five rules on five versions of one job. Copying our rule was only a
 
 A role decides who sits above whom, and so whose records each person can see. A profile decides what a person may do, such as delete or export. The free plan comes with two of each, and both places are already filled.
 
-![Zoho CRM New Role page saying the current edition cannot have more than 2 roles, with an upgrade button]()
+![Zoho CRM New Role page saying the current edition cannot have more than 2 roles, with an upgrade button](https://bbusiness.online/wp-content/uploads/2026/12/zoho-crm-free-plan-two-roles-limit.png)
 
 *The New Role button works, and then shows this page.*
 
