@@ -13,11 +13,11 @@ Backup of every article with its images and SEO details. The number before the d
 
 ## What is in each folder
 
-- **article.md**: the article to read, with images and SEO details
-- **content.html**: the exact WordPress content
-- **post.json**: title, slug, SEO fields and image details
+- **article.md**: the article only, to read
+- **paste-into-wordpress.html**: the article only, ready to paste into Gutenberg with headings, tables, images and captions
+- **seo.md**: SEO title, meta description, slug, keyword and image SEO
 - **images**: the original screenshots
 
-## How an article goes back to the website
+## Putting an article back
 
-The small plugin in `bb-articles-sync` is written but not tested or installed yet. Once it is installed, in WordPress open **Tools > BB Articles** and press **Restore**. It brings back the text, images, slug and SEO fields as a draft. New articles added here arrive on the website as drafts. It never publishes anything.
+Open paste-into-wordpress.html, press the copy button above the file, and paste into an empty WordPress post.

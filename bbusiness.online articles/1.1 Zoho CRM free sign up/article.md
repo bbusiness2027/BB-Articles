@@ -1,13 +1,3 @@
----
-article: 1.1
-state: published
-title: "Zoho CRM Free Sign Up on the India Data Centre: Default CRM or Industry CRM, and the First Lead"
-slug: zoho-crm-free-sign-up-india-data-centre-first-lead
-seo_title: "Zoho CRM Free Sign Up: India Data Centre to First Lead"
-seo_description: "Zoho CRM free sign up on the India data centre: choose Default or Industry CRM, handle the 15-day trial notice and save your first lead."
-focus_keyword: zoho crm free sign up
----
-
 # Zoho CRM Free Sign Up on the India Data Centre: Default CRM or Industry CRM, and the First Lead
 
 The Zoho CRM free sign up takes a few minutes. The choices that follow you for months come straight after it: which data centre holds your records, whether you start with Default CRM or Industry CRM, and why a brand-new account can say “Expires in 15 day(s)” when you wanted the free plan.
@@ -26,7 +16,7 @@ Fixing it later is slow. One email address cannot hold accounts in two data cent
 
 After sign-up, Zoho asks “How would you like to start?” and gives two cards. The badge on Industry CRM says “Recommended for most”, which makes it tempting to click without reading.
 
-![Zoho CRM free sign up screen asking a small team to choose Default CRM or Industry CRM](images/choose-default-or-industry-crm-free-edition-setup-small-team.webp)
+![Zoho CRM free sign up screen asking a small team to choose Default CRM or Industry CRM](https://bbusiness.online/wp-content/uploads/2026/12/choose-default-or-industry-crm-free-edition-setup-small-team.webp)
 
 *First launch: pick Default CRM to start now, or Industry CRM for sector modules with a guided setup.*
 
@@ -34,7 +24,7 @@ After sign-up, Zoho asks “How would you like to start?” and gives two cards.
 
 Choose Industry CRM when your records are not really leads and deals, for example admissions or property listings, and you are ready to spend time on the guided setup before entering anyone.
 
-![Zoho Default CRM selected for a small business, with leads, contacts, accounts, deals and tasks ready](images/default-crm-selected-standard-modules-ready-small-business-team.webp)
+![Zoho Default CRM selected for a small business, with leads, contacts, accounts, deals and tasks ready](https://bbusiness.online/wp-content/uploads/2026/12/default-crm-selected-standard-modules-ready-small-business-team.webp)
 
 *Default CRM selected: leads, contacts, accounts, deals and activity modules are ready before you click Launch My CRM.*
 
@@ -62,7 +52,7 @@ So build only with what the free plan keeps. These are the limits that matter in
 
 The Home screen greets you with a Quick Setup panel. It is easy to press Skip, but two of its items change how every later record looks.
 
-![Zoho CRM setup checklist on the home screen with invite users, home currency and roles for a small business](images/crm-home-quick-setup-organization-checklist-small-team.webp)
+![Zoho CRM setup checklist on the home screen with invite users, home currency and roles for a small business](https://bbusiness.online/wp-content/uploads/2026/12/crm-home-quick-setup-organization-checklist-small-team.webp)
 
 *After launch: the Quick Setup checklist for inviting your two team members, setting business hours, home currency and roles, plus the import option.*
 
@@ -82,7 +72,7 @@ A saved name is not yet a useful lead. Do these three things in the same sitting
 
 Now open the **Timeline** tab on the lead. Everything is there in order, with the time and the person who did it.
 
-![First lead in Zoho CRM free, its timeline showing a call note for 1,400 sq ft of bathroom tiles and a quote task](images/crm-lead-timeline-call-note-quote-task.png)
+![First lead in Zoho CRM free, its timeline showing a call note for 1,400 sq ft of bathroom tiles and a quote task](https://bbusiness.online/wp-content/uploads/2026/12/crm-lead-timeline-call-note-quote-task.png)
 
 *Read from the bottom up: lead saved, call noted, quote task added.*
 
@@ -98,7 +88,7 @@ If the upload sits on “Scanning for viruses”, reload the import page and cho
 
 Next, save a view so that the list answers a question. Ours is called Pune Enquiries and has one rule: phone starts with 020, the Pune landline code.
 
-![Zoho CRM leads list filtered by the 020 phone code, showing eight Pune enquiries and a 15 December task flag](images/crm-leads-list-filtered-by-pune-phone-code.png)
+![Zoho CRM leads list filtered by the 020 phone code, showing eight Pune enquiries and a 15 December task flag](https://bbusiness.online/wp-content/uploads/2026/12/crm-leads-list-filtered-by-pune-phone-code.png)
 
 *One saved filter, phone starts with 020, keeps the Pune enquiries together. The green flag is the next task date.*
 
@@ -110,7 +100,7 @@ When an enquiry becomes a job with a price, it belongs in Deals. This is also wh
 
 Each deal here is a tile job with a customer, an amount and a closing date. We opened the board and picked the ready-made view called Closing Next Month.
 
-![Zoho CRM free Kanban board with four tile deals, odds rising from 10% at Qualification to 60% at Identify Decision Makers](images/crm-deals-board-stage-probability-tile-jobs.png)
+![Zoho CRM free Kanban board with four tile deals, odds rising from 10% at Qualification to 60% at Identify Decision Makers](https://bbusiness.online/wp-content/uploads/2026/12/crm-deals-board-stage-probability-tile-jobs.png)
 
 *Four tile jobs closing in January. Each column shows its total value and the chance of a yes.*
 
@@ -159,27 +149,3 @@ The limit is 5,000 records across all modules together, not 5,000 leads. Contact
 ### What should I do first after signing up?
 
 Check that the address says crm.zoho.in, set the home currency and correct your name. Then add one live enquiry with a note and a dated task. Import the rest only after that first record looks right, so that a mistake in your sheet is not repeated across every row.
-
----
-
-## SEO details
-
-| Field | Value |
-| --- | --- |
-| SEO title | Zoho CRM Free Sign Up: India Data Centre to First Lead |
-| Meta description | Zoho CRM free sign up on the India data centre: choose Default or Industry CRM, handle the 15-day trial notice and save your first lead. |
-| URL slug | zoho-crm-free-sign-up-india-data-centre-first-lead |
-| Focus keyword | zoho crm free sign up |
-| Post title (H1) | Zoho CRM Free Sign Up on the India Data Centre: Default CRM or Industry CRM, and the First Lead |
-| Status | published |
-
-## Image SEO
-
-| Image | Title | Alt text | Caption | Description |
-| --- | --- | --- | --- | --- |
-| ![](images/choose-default-or-industry-crm-free-edition-setup-small-team.webp) | Zoho CRM free sign up: Default CRM or Industry CRM | Zoho CRM free sign up screen asking a small team to choose Default CRM or Industry CRM | First launch: pick Default CRM to start now, or Industry CRM for sector modules with a guided setup. | The first choice after a Zoho CRM free sign up. Default CRM opens at once with standard modules, while Industry CRM starts a guided setup. |
-| ![](images/default-crm-selected-standard-modules-ready-small-business-team.webp) | Zoho Default CRM with standard modules ready | Zoho Default CRM selected for a small business, with leads, contacts, accounts, deals and tasks ready | Default CRM selected: leads, contacts, accounts, deals and activity modules are ready before you click Launch My CRM. | The Default CRM confirmation after a Zoho CRM free sign up, listing the modules prepared before the account is launched. |
-| ![](images/crm-home-quick-setup-organization-checklist-small-team.webp) | Zoho CRM setup checklist for small business | Zoho CRM setup checklist on the home screen with invite users, home currency and roles for a small business | After launch: the Quick Setup checklist for inviting your two team members, setting business hours, home currency and roles, plus the import option. | The Quick Setup panel seen after a Zoho CRM free sign up. Home currency and the user name are the two items to fix before the first lead. |
-| ![](images/crm-lead-timeline-call-note-quote-task.png) | First lead in Zoho CRM free: timeline with call note | First lead in Zoho CRM free, its timeline showing a call note for 1,400 sq ft of bathroom tiles and a quote task | Read from the bottom up: lead saved, call noted, quote task added. | The History tab of a first lead after a Zoho CRM free sign up, with the lead saved, the call note written and the quote task added. |
-| ![](images/crm-leads-list-filtered-by-pune-phone-code.png) | Zoho CRM leads list filtered by Pune phone code | Zoho CRM leads list filtered by the 020 phone code, showing eight Pune enquiries and a 15 December task flag | One saved filter, phone starts with 020, keeps the Pune enquiries together. The green flag is the next task date. | A saved leads view on a new Zoho CRM free account. Eight enquiries match the Pune phone code and one has a task date. |
-| ![](images/crm-deals-board-stage-probability-tile-jobs.png) | Zoho CRM free Kanban board for tile deals | Zoho CRM free Kanban board with four tile deals, odds rising from 10% at Qualification to 60% at Identify Decision Makers | Four tile jobs closing in January. Each column shows its total value and the chance of a yes. | The deals board a small supplier keeps after a Zoho CRM free sign up, with the stage total and probability above each column. |

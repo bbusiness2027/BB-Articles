@@ -1,13 +1,3 @@
----
-article: 1.3
-state: draft, to be extended
-title: "Zoho CRM Import Skipped Records: How Six Blank Last Names Cost a Tile Shop Six Enquiries"
-slug: zoho-crm-import-skipped-records-blank-last-name
-seo_title: "Zoho CRM Import Skipped Records: Fix Blank Last Names"
-seo_description: "Zoho CRM import skipped records and no warning? See where Zoho lists them, why a blank last name blocks a lead, and how to import only those rows again."
-focus_keyword: zoho crm import skipped records
----
-
 # Zoho CRM Import Skipped Records: How Six Blank Last Names Cost a Tile Shop Six Enquiries
 
 Zoho CRM import skipped records are easy to miss, because the import still ends with a green tick and the words “Leads import has been completed”. You close the box, start calling, and only weeks later someone asks why a customer from the sheet was never rung.
@@ -20,7 +10,7 @@ We brought a sheet of 30 tile enquiries into the Leads module. Zoho added 24 and
 
 The trouble starts one step before the import. On the Field Mapping page, every column in our sheet was matched to a Zoho field. The left side said 7 mapped and 0 unmapped, which looks like a clean bill of health.
 
-![Import Leads field mapping page with 7 mapped and 0 unmapped columns before a sheet with blank last names is submitted](images/import-leads-all-columns-matched-blank-last-names.png)
+![Import Leads field mapping page with 7 mapped and 0 unmapped columns before a sheet with blank last names is submitted](https://bbusiness.online/wp-content/uploads/2026/12/import-leads-all-columns-matched-blank-last-names.png)
 
 *Seven columns matched, none left over. The blank cells further down the sheet are not mentioned.*
 
@@ -34,7 +24,7 @@ The Import Status box has a link to **Import History**. If you have closed it, u
 
 Click **View Imported Modules** under yours. A small table opens with three counts: Added, Updated and Skipped.
 
-![Zoho CRM Import History page with 24 leads added, 0 updated and 6 skipped, with the Skipped count marked](images/zoho-import-history-24-added-6-skipped.png)
+![Zoho CRM Import History page with 24 leads added, 0 updated and 6 skipped, with the Skipped count marked](https://bbusiness.online/wp-content/uploads/2026/12/zoho-import-history-24-added-6-skipped.png)
 
 *Import History gives the real result: 24 added, 6 skipped.*
 
@@ -44,7 +34,7 @@ Compare Added plus Skipped with the number of rows in your sheet. Ours came to 3
 
 Click the Skipped number and Zoho opens an Import Summary. It lists the skipped rows with a Warnings column and an Errors column. All six of ours had the same error, the one in the heading above.
 
-![Zoho import summary listing 6 skipped records with an empty Last Name column and a mandatory field error in each row](images/zoho-import-summary-skipped-rows-empty-last-name.png)
+![Zoho import summary listing 6 skipped records with an empty Last Name column and a mandatory field error in each row](https://bbusiness.online/wp-content/uploads/2026/12/zoho-import-summary-skipped-rows-empty-last-name.png)
 
 *Six rows, one shared gap. The Errors column gives the reason beside each row.*
 
@@ -75,7 +65,7 @@ Do not upload the whole sheet a second time. The 24 good rows are already in, an
 4. In Leads, open the arrow beside Create Lead and choose **Import Leads**.
 5. Pick **Add as new Leads**, check the matching, and submit.
 
-![Zoho CRM leads list with the 6 skipped leads added under Last Name and a total of 39 records](images/zoho-leads-list-after-corrected-import.png)
+![Zoho CRM leads list with the 6 skipped leads added under Last Name and a total of 39 records](https://bbusiness.online/wp-content/uploads/2026/12/zoho-leads-list-after-corrected-import.png)
 
 *The six names are now under Last Name, and the total is 39.*
 
@@ -126,25 +116,3 @@ Open Import History, click View Imported Modules, then the Skipped number. The l
 ### Does a skipped row mean my file is damaged?
 
 No. A skipped row was read correctly and turned down for a reason, which Zoho shows in the Errors column. The other rows are not affected. A damaged or unsupported file would normally stop at the upload step instead.
-
----
-
-## SEO details
-
-| Field | Value |
-| --- | --- |
-| SEO title | Zoho CRM Import Skipped Records: Fix Blank Last Names |
-| Meta description | Zoho CRM import skipped records and no warning? See where Zoho lists them, why a blank last name blocks a lead, and how to import only those rows again. |
-| URL slug | zoho-crm-import-skipped-records-blank-last-name |
-| Focus keyword | zoho crm import skipped records |
-| Post title (H1) | Zoho CRM Import Skipped Records: How Six Blank Last Names Cost a Tile Shop Six Enquiries |
-| Status | draft, to be extended |
-
-## Image SEO
-
-| Image | Title | Alt text | Caption | Description |
-| --- | --- | --- | --- | --- |
-| ![](images/import-leads-all-columns-matched-blank-last-names.png) | Zoho CRM import leads page with all columns matched | Import Leads field mapping page with 7 mapped and 0 unmapped columns before a sheet with blank last names is submitted | Seven columns matched, none left over. The blank cells further down the sheet are not mentioned. | The Field Mapping step of a lead import. Every column of a 30 row enquiry sheet is matched to a CRM field, and two rows from the file are shown beside the fields. |
-| ![](images/zoho-import-history-24-added-6-skipped.png) | Zoho CRM import skipped records: 24 added, 6 skipped | Zoho CRM Import History page with 24 leads added, 0 updated and 6 skipped, with the Skipped count marked | Import History gives the real result: 24 added, 6 skipped. | The Import History tab under Data Administration. The modules table is open for one leads import and the Skipped count of 6 is marked as the number to click. |
-| ![](images/zoho-import-summary-skipped-rows-empty-last-name.png) | Zoho lead import skipped rows with empty Last Name | Zoho import summary listing 6 skipped records with an empty Last Name column and a mandatory field error in each row | Six rows, one shared gap. The Errors column gives the reason beside each row. | The Skipped Records tab of an import summary. It lists sheet rows 4, 9, 13, 19, 25 and 30 with first name, company, phone and city present and last name missing. |
-| ![](images/zoho-leads-list-after-corrected-import.png) | Skipped leads in Zoho CRM after the corrected import | Zoho CRM leads list with the 6 skipped leads added under Last Name and a total of 39 records | The six names are now under Last Name, and the total is 39. | A leads list after a second import of only the corrected rows. The six shop owners appear near the top and the record count has gone from 33 to 39. |

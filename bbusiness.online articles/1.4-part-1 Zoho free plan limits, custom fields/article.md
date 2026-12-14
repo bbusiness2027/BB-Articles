@@ -1,13 +1,3 @@
----
-article: 1.4-part-1
-state: part of 1.4, do not publish alone
-title: "Zoho CRM Free Custom Fields Are Locked: How a Tuition Centre Can Rename the Default Fields Instead"
-slug: zoho-crm-free-custom-fields-rename-default-fields
-seo_title: "Zoho CRM Free Custom Fields Locked? Rename Default Fields"
-seo_description: "Zoho CRM free custom fields are locked, but you can rename default fields. See how a tuition centre gets Class, Subject and Monthly Fee without paying."
-focus_keyword: zoho crm free custom fields
----
-
 # Zoho CRM Free Custom Fields Are Locked: How a Tuition Centre Can Rename the Default Fields Instead
 
 Zoho CRM free custom fields are locked. The free plan lets you open the form editor and shows you every field type, but all of them are switched off. For a tuition centre that needs Class, Subject and Parent Name on each enquiry, that looks like the end of the road.
@@ -56,7 +46,7 @@ Industry arrives with choices such as Data/Telecom OEM and Government/Military. 
 
 In the same Edit Properties box, the gear icon beside Pick List Option has **Add Bulk Options**. We typed six subjects, one on each line, and added them together.
 
-![Pick List Properties box with the Industry field renamed Subject and tuition subjects added as choices](images/rename-industry-dropdown-to-tuition-subjects.png)
+![Pick List Properties box with the Industry field renamed Subject and tuition subjects added as choices](https://bbusiness.online/wp-content/uploads/2026/12/rename-industry-dropdown-to-tuition-subjects.png)
 
 *Industry is now Subject, with the centre’s own choices in the list.*
 
@@ -68,7 +58,7 @@ Keep the list short. “Maths and Science” is worth its own choice if half you
 
 Here is one lead after the change. Aarohi is in Class 9 and wants Maths and Science at Rs. 2,400 a month. The fee sits in what used to be Annual Revenue, and Zoho adds the rupee sign by itself.
 
-![Student lead page with Subject, Monthly Fee and Parent Name shown in renamed default fields](images/student-enquiry-with-renamed-lead-fields.png)
+![Student lead page with Subject, Monthly Fee and Parent Name shown in renamed default fields](https://bbusiness.online/wp-content/uploads/2026/12/student-enquiry-with-renamed-lead-fields.png)
 
 *Subject, fee and parent in one lead. The Skype icon gives away what the last field used to be.*
 
@@ -80,7 +70,7 @@ It is harmless on screen, but it tells you how to choose. If that icon will conf
 
 Renamed fields can be list columns too. Click the small icon at the right end of the heading row, choose **Manage Columns**, tick the ones you want and save.
 
-![Leads list of seven tuition enquiries with School, Class and Subject columns on the Zoho CRM free plan](images/tuition-enquiries-list-class-and-subject-columns.png)
+![Leads list of seven tuition enquiries with School, Class and Subject columns on the Zoho CRM free plan](https://bbusiness.online/wp-content/uploads/2026/12/tuition-enquiries-list-class-and-subject-columns.png)
 
 *Class and Subject work as list columns, so the front desk can scan the whole sheet.*
 
@@ -137,24 +127,3 @@ Yes. Open Edit Properties again and type the old name. If you added dropdown cho
 ### Do renamed fields work when I import a sheet?
 
 The renamed field keeps its place in the module, so you can match your sheet's column to it on the mapping page. Check each match by eye before you submit, because a column called Class may not be paired for you.
-
----
-
-## SEO details
-
-| Field | Value |
-| --- | --- |
-| SEO title | Zoho CRM Free Custom Fields Locked? Rename Default Fields |
-| Meta description | Zoho CRM free custom fields are locked, but you can rename default fields. See how a tuition centre gets Class, Subject and Monthly Fee without paying. |
-| URL slug | zoho-crm-free-custom-fields-rename-default-fields |
-| Focus keyword | zoho crm free custom fields |
-| Post title (H1) | Zoho CRM Free Custom Fields Are Locked: How a Tuition Centre Can Rename the Default Fields Instead |
-| Status | part of 1.4, do not publish alone |
-
-## Image SEO
-
-| Image | Title | Alt text | Caption | Description |
-| --- | --- | --- | --- | --- |
-| ![](images/rename-industry-dropdown-to-tuition-subjects.png) | Rename Zoho CRM default fields: Industry changed to Subject | Pick List Properties box with the Industry field renamed Subject and tuition subjects added as choices | Industry is now Subject, with the centre’s own choices in the list. | The properties box of a default dropdown field. The label reads Subject and the choices include Science, Maths and Science, and English. |
-| ![](images/student-enquiry-with-renamed-lead-fields.png) | Student enquiry in Zoho CRM with renamed fields | Student lead page with Subject, Monthly Fee and Parent Name shown in renamed default fields | Subject, fee and parent in one lead. The Skype icon gives away what the last field used to be. | A student enquiry for Class 9. The subject is Maths and Science, the monthly fee is Rs. 2,400 and the parent name sits in the old Skype ID field. |
-| ![](images/tuition-enquiries-list-class-and-subject-columns.png) | Zoho CRM leads list with class and subject columns | Leads list of seven tuition enquiries with School, Class and Subject columns on the Zoho CRM free plan | Class and Subject work as list columns, so the front desk can scan the whole sheet. | A leads list for a tuition centre. Seven students appear with school, class and subject, above older enquiries from other businesses. |

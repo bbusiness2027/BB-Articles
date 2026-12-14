@@ -1,13 +1,3 @@
----
-article: 1.2
-state: published
-title: "Zoho CRM Workflow Not Triggering or Web Form Leads Not Showing: Every Place a Website Enquiry Gets Stuck"
-slug: zoho-crm-workflow-not-triggering-web-form-leads-approval
-seo_title: "Zoho CRM Workflow Not Triggering on Web Form Leads"
-seo_description: "Zoho CRM workflow not triggering or web form leads not showing? Follow one website enquiry step by step and find the point where yours gets stuck."
-focus_keyword: zoho crm workflow not triggering
----
-
 # Zoho CRM Workflow Not Triggering or Web Form Leads Not Showing: Every Place a Website Enquiry Gets Stuck
 
 Zoho CRM workflow not triggering, web form leads not showing, no call-back task for a customer who wrote yesterday: these look like three faults. In our account they were one enquiry stopped at one step.
@@ -30,7 +20,7 @@ Two pages tell you almost everything. The first is **Setup > Channels > Webforms
 
 Our form showed two submissions and no leads. That one row ends the argument between the shop owner and whoever built the website.
 
-![Zoho web form leads not showing, with 2 submissions out of 4 visits beside 0 leads for a tile quote form](images/web-form-two-submissions-zero-leads.png)
+![Zoho web form leads not showing, with 2 submissions out of 4 visits beside 0 leads for a tile quote form](https://bbusiness.online/wp-content/uploads/2026/12/web-form-two-submissions-zero-leads.png)
 
 *Two people sent the form. The Leads figure beside them is still zero.*
 
@@ -60,7 +50,7 @@ Both visitors saw the thank-you message, and Zoho counted both. The Leads list s
 
 It is easy to miss because it is not a tab. You reach it through the three dots beside the Create Lead button, between Mass Email and Deduplicate Leads.
 
-![Approve Leads in Zoho CRM marked in the three dots menu, while the leads list still shows 8 records](images/leads-list-approve-leads-menu-missing-form-leads.png)
+![Approve Leads in Zoho CRM marked in the three dots menu, while the leads list still shows 8 records](https://bbusiness.online/wp-content/uploads/2026/12/leads-list-approve-leads-menu-missing-form-leads.png)
 
 *Approve Leads is in the three dots menu. The list still counts 8 records.*
 
@@ -70,7 +60,7 @@ Look at the total at the bottom of that screen. This saved list collects phone n
 
 The page opens on **Unique Leads**. The dropdown beside it also has **Duplicate Leads** and **Leads with invalid entries**. If the first list is empty, look at the other two before you decide that the enquiry is lost.
 
-![Zoho Approve Leads page listing two web form leads under Unique Leads, one with call after 6 pm as its phone](images/web-form-requests-held-in-lead-approval.png)
+![Zoho Approve Leads page listing two web form leads under Unique Leads, one with call after 6 pm as its phone](https://bbusiness.online/wp-content/uploads/2026/12/web-form-requests-held-in-lead-approval.png)
 
 *Both requests are under Unique Leads, even the one with words in the phone box.*
 
@@ -88,7 +78,7 @@ Zoho’s [web form help page](https://help.zoho.com/portal/en/kb/crm/troubleshoo
 
 Our rule is called Call New Quote Request. When a lead is created, it gives the owner a task, “Call back and take tile measurements”, due the next day. It applies to all leads, so there is no condition that could fail.
 
-![Zoho CRM workflow not triggering although the rule is active for all leads and runs when a lead is created](images/workflow-rule-runs-when-lead-is-created.webp)
+![Zoho CRM workflow not triggering although the rule is active for all leads and runs when a lead is created](https://bbusiness.online/wp-content/uploads/2026/12/workflow-rule-runs-when-lead-is-created.webp)
 
 *The rule is active and has no condition to fail. It is waiting for a lead to be created.*
 
@@ -102,13 +92,13 @@ So if your missing customer is in Approve Leads, leave the workflow alone. The r
 
 We ticked one request, pressed **Approve** and left the other one waiting, to see exactly what changes.
 
-![Approved Zoho web form lead in the first row of the leads list, with a 14 December task tag and 9 total records](images/leads-list-after-web-form-lead-approved.png)
+![Approved Zoho web form lead in the first row of the leads list, with a 14 December task tag and 9 total records](https://bbusiness.online/wp-content/uploads/2026/12/leads-list-after-web-form-lead-approved.png)
 
 *After one approval the total moves from 8 to 9, and the new lead has its task tag.*
 
 The list went from 8 to 9 at once. Then we opened the lead and clicked **Timeline**.
 
-![Zoho CRM workflow task at 09:09 PM after approval, above the web form lead submitted at 09:03 PM](images/lead-timeline-task-created-after-approval.png)
+![Zoho CRM workflow task at 09:09 PM after approval, above the web form lead submitted at 09:03 PM](https://bbusiness.online/wp-content/uploads/2026/12/lead-timeline-task-created-after-approval.png)
 
 *The form came in at 09:03 PM. The workflow made its task at 09:09 PM, when the lead was approved.*
 
@@ -189,27 +179,3 @@ Not for this problem. An enquiry waiting for approval is not in Leads, so an edi
 ### Is the task’s due date counted from the form or from the approval?
 
 Ours was set to one day after the trigger, and the task was created at approval. Both fell on the same evening, so our test cannot separate them. Check the first lead you approve on a later day before you rely on the date.
-
----
-
-## SEO details
-
-| Field | Value |
-| --- | --- |
-| SEO title | Zoho CRM Workflow Not Triggering on Web Form Leads |
-| Meta description | Zoho CRM workflow not triggering or web form leads not showing? Follow one website enquiry step by step and find the point where yours gets stuck. |
-| URL slug | zoho-crm-workflow-not-triggering-web-form-leads-approval |
-| Focus keyword | zoho crm workflow not triggering |
-| Post title (H1) | Zoho CRM Workflow Not Triggering or Web Form Leads Not Showing: Every Place a Website Enquiry Gets Stuck |
-| Status | published |
-
-## Image SEO
-
-| Image | Title | Alt text | Caption | Description |
-| --- | --- | --- | --- | --- |
-| ![](images/web-form-two-submissions-zero-leads.png) | Zoho web form leads not showing: 2 submissions, 0 leads | Zoho web form leads not showing, with 2 submissions out of 4 visits beside 0 leads for a tile quote form | Two people sent the form. The Leads figure beside them is still zero. | The Webforms page for a quote form whose Zoho web form leads are not showing. Both submissions are held at the approval step. |
-| ![](images/leads-list-approve-leads-menu-missing-form-leads.png) | Approve Leads in the Zoho CRM three dots menu | Approve Leads in Zoho CRM marked in the three dots menu, while the leads list still shows 8 records | Approve Leads is in the three dots menu. The list still counts 8 records. | Where to look when Zoho web form leads are not showing: the Approve Leads option in the actions menu of the Leads list. |
-| ![](images/web-form-requests-held-in-lead-approval.png) | Zoho Approve Leads page with held web form leads | Zoho Approve Leads page listing two web form leads under Unique Leads, one with call after 6 pm as its phone | Both requests are under Unique Leads, even the one with words in the phone box. | The Lead Approval page holding two web form leads that are not showing in the Leads module until they are approved. |
-| ![](images/workflow-rule-runs-when-lead-is-created.webp) | Zoho CRM workflow not triggering: rule set to lead created | Zoho CRM workflow not triggering although the rule is active for all leads and runs when a lead is created | The rule is active and has no condition to fail. It is waiting for a lead to be created. | An active rule behind a Zoho CRM workflow not triggering on web form leads. It runs on lead creation and assigns a call-back task. |
-| ![](images/leads-list-after-web-form-lead-approved.png) | Zoho web form lead in the list after approval | Approved Zoho web form lead in the first row of the leads list, with a 14 December task tag and 9 total records | After one approval the total moves from 8 to 9, and the new lead has its task tag. | The leads list after Approve Leads was used. The Zoho web form lead that was not showing is now the first row. |
-| ![](images/lead-timeline-task-created-after-approval.png) | Zoho CRM workflow task created after web form approval | Zoho CRM workflow task at 09:09 PM after approval, above the web form lead submitted at 09:03 PM | The form came in at 09:03 PM. The workflow made its task at 09:09 PM, when the lead was approved. | The lead timeline that explains a Zoho CRM workflow not triggering: the web form lead waited six minutes for approval before its task was made. |

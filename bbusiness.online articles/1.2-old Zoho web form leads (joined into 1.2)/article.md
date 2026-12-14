@@ -1,13 +1,3 @@
----
-article: 1.2-old
-state: old copy, do not publish
-title: "Zoho Web Form Leads Not Showing in Leads: They Are Waiting in Approve Leads"
-slug: zoho-web-form-leads-not-showing-approve-leads
-seo_title: "Zoho Web Form Leads Not Showing? Check Approve Leads"
-seo_description: "Zoho web form leads not showing in your list? See how to find them in Approve Leads, approve them and stop new website enquiries from waiting."
-focus_keyword: zoho web form leads not showing
----
-
 # Zoho Web Form Leads Not Showing in Leads: They Are Waiting in Approve Leads
 
 When Zoho web form leads are not showing in your Leads list, the form has often done its job. The visitor saw the thank-you message, Zoho counted the submission, and the enquiry is sitting on a separate page called Approve Leads. Nothing in the normal list tells you it is there.
@@ -20,7 +10,7 @@ We connected a quote form for a Pune tile supplier to the CRM, sent two requests
 
 Before you touch the website, find out which side is at fault. Go to Setup, then Channels, then Webforms. Each form has a row with two figures side by side: Submissions and Leads.
 
-![Zoho web form leads not showing, with 2 submissions out of 4 visits beside 0 leads for a tile quote form](images/web-form-two-submissions-zero-leads.png)
+![Zoho web form leads not showing, with 2 submissions out of 4 visits beside 0 leads for a tile quote form](https://bbusiness.online/wp-content/uploads/2026/12/web-form-two-submissions-zero-leads.png)
 
 *Two people sent the form. The Leads figure beside them is still zero.*
 
@@ -41,7 +31,7 @@ The page is easy to miss because it is not a tab or a list view. It is inside th
 2. Click the three dots beside the Create Lead button.
 3. Choose **Approve Leads**.
 
-![Approve Leads in Zoho CRM marked in the three dots menu, while the leads list still shows 8 records](images/leads-list-approve-leads-menu-missing-form-leads.png)
+![Approve Leads in Zoho CRM marked in the three dots menu, while the leads list still shows 8 records](https://bbusiness.online/wp-content/uploads/2026/12/leads-list-approve-leads-menu-missing-form-leads.png)
 
 *Approve Leads is in the three dots menu. The list still counts 8 records.*
 
@@ -51,7 +41,7 @@ Look at the total at the bottom of that screen. The saved view collects phone nu
 
 The Lead Approval page opens with two dropdowns. The second one matters. It starts on **Unique Leads** and also offers **Duplicate Leads** and **Leads with invalid entries**. If the first list is empty, check the other two before deciding the enquiry is lost.
 
-![Zoho Approve Leads page listing two web form leads under Unique Leads, one with call after 6 pm as its phone](images/web-form-requests-held-in-lead-approval.png)
+![Zoho Approve Leads page listing two web form leads under Unique Leads, one with call after 6 pm as its phone](https://bbusiness.online/wp-content/uploads/2026/12/web-form-requests-held-in-lead-approval.png)
 
 *Both requests are under Unique Leads, even the one with words in the phone box.*
 
@@ -69,7 +59,7 @@ There is one catch in the second row. The same help page says duplicates on a un
 
 Tick the box beside the request and press **Approve** under the table. We approved the home stay and left the snack shop waiting, to see exactly what changes.
 
-![Approved Zoho web form lead in the first row of the leads list, with a 14 December task tag and 9 total records](images/leads-list-after-web-form-lead-approved.png)
+![Approved Zoho web form lead in the first row of the leads list, with a 14 December task tag and 9 total records](https://bbusiness.online/wp-content/uploads/2026/12/leads-list-after-web-form-lead-approved.png)
 
 *After one approval the total moves from 8 to 9, and the new lead has its task tag.*
 
@@ -130,25 +120,3 @@ Do not count on it. We have not tested it, and the setting is described as apply
 ### Can I approve several web form leads together?
 
 Yes. The table has a tick box for each row and one in the heading for the whole page. Change the rows per page at the bottom if the queue is long, and check for junk before approving everything.
-
----
-
-## SEO details
-
-| Field | Value |
-| --- | --- |
-| SEO title | Zoho Web Form Leads Not Showing? Check Approve Leads |
-| Meta description | Zoho web form leads not showing in your list? See how to find them in Approve Leads, approve them and stop new website enquiries from waiting. |
-| URL slug | zoho-web-form-leads-not-showing-approve-leads |
-| Focus keyword | zoho web form leads not showing |
-| Post title (H1) | Zoho Web Form Leads Not Showing in Leads: They Are Waiting in Approve Leads |
-| Status | old copy, do not publish |
-
-## Image SEO
-
-| Image | Title | Alt text | Caption | Description |
-| --- | --- | --- | --- | --- |
-| ![](images/web-form-two-submissions-zero-leads.png) | Zoho web form leads not showing: 2 submissions, 0 leads | Zoho web form leads not showing, with 2 submissions out of 4 visits beside 0 leads for a tile quote form | Two people sent the form. The Leads figure beside them is still zero. | The Webforms page for a quote form whose Zoho web form leads are not showing. Both submissions are held at the approval step. |
-| ![](images/leads-list-approve-leads-menu-missing-form-leads.png) | Approve Leads in the Zoho CRM three dots menu | Approve Leads in Zoho CRM marked in the three dots menu, while the leads list still shows 8 records | Approve Leads is in the three dots menu. The list still counts 8 records. | Where to look when Zoho web form leads are not showing: the Approve Leads option in the actions menu of the Leads list. |
-| ![](images/web-form-requests-held-in-lead-approval.png) | Zoho Approve Leads page with held web form leads | Zoho Approve Leads page listing two web form leads under Unique Leads, one with call after 6 pm as its phone | Both requests are under Unique Leads, even the one with words in the phone box. | The Lead Approval page holding two web form leads that are not showing in the Leads module until they are approved. |
-| ![](images/leads-list-after-web-form-lead-approved.png) | Zoho web form lead in the list after approval | Approved Zoho web form lead in the first row of the leads list, with a 14 December task tag and 9 total records | After one approval the total moves from 8 to 9, and the new lead has its task tag. | The leads list after Approve Leads was used. The Zoho web form lead that was not showing is now the first row. |
