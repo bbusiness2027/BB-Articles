@@ -7,7 +7,7 @@
 | URL slug | zoho-crm-free-record-limit-data-storage |
 | Focus keyword | zoho crm free record limit |
 | Post title (H1) | Zoho CRM Free Record Limit: Why a Shop With 57 Leads Had Already Used 128 of Its 5,000 Records |
-| Status | part of 1.4, do not publish alone |
+| Status | joined into 1.4, do not publish |
 
 ## Image SEO
 

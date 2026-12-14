@@ -7,7 +7,7 @@
 | URL slug | zoho-crm-free-custom-fields-rename-default-fields |
 | Focus keyword | zoho crm free custom fields |
 | Post title (H1) | Zoho CRM Free Custom Fields Are Locked: How a Tuition Centre Can Rename the Default Fields Instead |
-| Status | part of 1.4, do not publish alone |
+| Status | joined into 1.4, do not publish |
 
 ## Image SEO
 
