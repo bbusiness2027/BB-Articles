@@ -1,0 +1,70 @@
+{
+  "folder": "bbusiness.online articles/1.2 Zoho website form to follow-up task",
+  "article": "1.2",
+  "state": "published",
+  "wp_id": 660,
+  "title": "Zoho CRM Workflow Not Triggering or Web Form Leads Not Showing: Every Place a Website Enquiry Gets Stuck",
+  "slug": "zoho-crm-workflow-not-triggering-web-form-leads-approval",
+  "seo_title": "Zoho CRM Workflow Not Triggering on Web Form Leads",
+  "seo_description": "Zoho CRM workflow not triggering or web form leads not showing? Follow one website enquiry step by step and find the point where yours gets stuck.",
+  "focus_keyword": "zoho crm workflow not triggering",
+  "robots": [
+    "index"
+  ],
+  "advanced_robots": {
+    "max-snippet": "-1",
+    "max-video-preview": "-1",
+    "max-image-preview": "large"
+  },
+  "category": "Uncategorized",
+  "images": [
+    {
+      "file": "web-form-two-submissions-zero-leads.png",
+      "wp_id": 653,
+      "title": "Zoho web form leads not showing: 2 submissions, 0 leads",
+      "alt": "Zoho web form leads not showing, with 2 submissions out of 4 visits beside 0 leads for a tile quote form",
+      "caption": "Two people sent the form. The Leads figure beside them is still zero.",
+      "description": "The Webforms page for a quote form whose Zoho web form leads are not showing. Both submissions are held at the approval step."
+    },
+    {
+      "file": "leads-list-approve-leads-menu-missing-form-leads.png",
+      "wp_id": 654,
+      "title": "Approve Leads in the Zoho CRM three dots menu",
+      "alt": "Approve Leads in Zoho CRM marked in the three dots menu, while the leads list still shows 8 records",
+      "caption": "Approve Leads is in the three dots menu. The list still counts 8 records.",
+      "description": "Where to look when Zoho web form leads are not showing: the Approve Leads option in the actions menu of the Leads list."
+    },
+    {
+      "file": "web-form-requests-held-in-lead-approval.png",
+      "wp_id": 655,
+      "title": "Zoho Approve Leads page with held web form leads",
+      "alt": "Zoho Approve Leads page listing two web form leads under Unique Leads, one with call after 6 pm as its phone",
+      "caption": "Both requests are under Unique Leads, even the one with words in the phone box.",
+      "description": "The Lead Approval page holding two web form leads that are not showing in the Leads module until they are approved."
+    },
+    {
+      "file": "workflow-rule-runs-when-lead-is-created.webp",
+      "wp_id": 657,
+      "title": "Zoho CRM workflow not triggering: rule set to lead created",
+      "alt": "Zoho CRM workflow not triggering although the rule is active for all leads and runs when a lead is created",
+      "caption": "The rule is active and has no condition to fail. It is waiting for a lead to be created.",
+      "description": "An active rule behind a Zoho CRM workflow not triggering on web form leads. It runs on lead creation and assigns a call-back task."
+    },
+    {
+      "file": "leads-list-after-web-form-lead-approved.png",
+      "wp_id": 656,
+      "title": "Zoho web form lead in the list after approval",
+      "alt": "Approved Zoho web form lead in the first row of the leads list, with a 14 December task tag and 9 total records",
+      "caption": "After one approval the total moves from 8 to 9, and the new lead has its task tag.",
+      "description": "The leads list after Approve Leads was used. The Zoho web form lead that was not showing is now the first row."
+    },
+    {
+      "file": "lead-timeline-task-created-after-approval.png",
+      "wp_id": 658,
+      "title": "Zoho CRM workflow task created after web form approval",
+      "alt": "Zoho CRM workflow task at 09:09 PM after approval, above the web form lead submitted at 09:03 PM",
+      "caption": "The form came in at 09:03 PM. The workflow made its task at 09:09 PM, when the lead was approved.",
+      "description": "The lead timeline that explains a Zoho CRM workflow not triggering: the web form lead waited six minutes for approval before its task was made."
+    }
+  ]
+}

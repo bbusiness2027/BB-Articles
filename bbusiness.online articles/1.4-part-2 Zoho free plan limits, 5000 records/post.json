@@ -1,0 +1,55 @@
+{
+  "folder": "bbusiness.online articles/1.4-part-2 Zoho free plan limits, 5000 records",
+  "article": "1.4-part-2",
+  "state": "part of 1.4, do not publish alone",
+  "wp_id": 676,
+  "title": "Zoho CRM Free Record Limit: Why a Shop With 57 Leads Had Already Used 128 of Its 5,000 Records",
+  "slug": "zoho-crm-free-record-limit-data-storage",
+  "seo_title": "Zoho CRM Free Record Limit: What Uses Up the 5,000",
+  "seo_description": "Zoho CRM free record limit: 5,000 covers leads, tasks, calls and notes. See how to check Zoho CRM data storage and make the free plan last longer.",
+  "focus_keyword": "zoho crm free record limit",
+  "robots": [
+    "noindex",
+    "nofollow"
+  ],
+  "advanced_robots": {
+    "max-snippet": "-1",
+    "max-video-preview": "-1",
+    "max-image-preview": "large"
+  },
+  "category": "Uncategorized",
+  "images": [
+    {
+      "file": "free-plan-record-limit-storage-meter.png",
+      "wp_id": 677,
+      "title": "Zoho CRM free record limit on the Storage page",
+      "alt": "Zoho CRM free plan Storage page with 4,872 records available out of 5,000 and the time of the last count",
+      "caption": "The number shown is what is left. The time of the last count is under the bar.",
+      "description": "The Data Storage tab on the free plan. It shows 4,872 of 5,000 records available, a small used part on the bar and the time of the last count, 6:00 AM."
+    },
+    {
+      "file": "data-storage-usage-by-module.png",
+      "wp_id": 678,
+      "title": "Zoho CRM data storage usage by module",
+      "alt": "Usage Details table on the Zoho CRM storage page listing records used by leads, deals, tasks, meetings and notes",
+      "caption": "Every module draws from the same 5,000 records, and notes are in the list too.",
+      "description": "Usage Details by module. Leads use 57 records, deals 15, accounts 15, tasks 14, contacts 10, meetings 9 and notes 6, all from the same 5,000."
+    },
+    {
+      "file": "one-enquiry-note-and-task-record-count.png",
+      "wp_id": 679,
+      "title": "How many records one enquiry uses in Zoho CRM",
+      "alt": "Lead page in Zoho CRM with one note and one open task, which together use three records",
+      "caption": "One enquiry with a note and a task. That is three records, not one.",
+      "description": "A tile enquiry with one note about the call and one open task. Together with the lead they use three records of the free plan."
+    },
+    {
+      "file": "untouched-records-open-tasks-warning.png",
+      "wp_id": 680,
+      "title": "Untouched Records in Zoho CRM storage with open tasks",
+      "alt": "Untouched Records box in Zoho CRM storage listing 45 leads and 14 tasks from a one-day-old account",
+      "caption": "A one-day-old account with 70 “untouched” records, open tasks included.",
+      "description": "The Untouched Records box lists 45 leads, 14 tasks, 9 meetings and 2 calls in a new account, including tasks that are due this week."
+    }
+  ]
+}

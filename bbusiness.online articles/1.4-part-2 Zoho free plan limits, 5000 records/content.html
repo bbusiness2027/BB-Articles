@@ -1,0 +1,223 @@
+<!-- wp:heading {"level":1} -->
+<h1 class="wp-block-heading">Zoho CRM Free Record Limit: Why a Shop With 57 Leads Had Already Used 128 of Its 5,000 Records</h1>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>The Zoho CRM free record limit is 5,000, and most owners read that as 5,000 customers. It is not. Leads, deals, tasks, meetings, calls and even notes are all counted together.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>We opened the storage page of our own free account to see how that works out. The account had 57 leads. It had used 128 records.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>Quick answer:</strong> go to <strong>Setup</strong>, then <strong>Data Administration</strong>, then <strong>Storage</strong>. The Data Storage tab shows how many of your 5,000 records are left and which module is using them. Every note and task you add to a lead takes one more. Anything lying in the recycle bin counts as well.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Where to check Zoho CRM data storage on the free plan</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Click the gear icon at the top right and look for Data Administration in the left menu. Storage is near the end of that group. You need to be the administrator, which in a small team is usually the person who signed up.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":677,"sizeSlug":"full","linkDestination":"none","lightbox":{"enabled":true}} -->
+<figure class="wp-block-image size-full"><img src="images/free-plan-record-limit-storage-meter.png" alt="Zoho CRM free plan Storage page with 4,872 records available out of 5,000 and the time of the last count" class="wp-image-677"/><figcaption class="wp-element-caption">The number shown is what is left. The time of the last count is under the bar.</figcaption></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>The big number is what is left, not what is used. Ours said 4,872 available, so 128 were gone. The thin orange strip at the start of the bar is the used part.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Look at the line under the bar too. It gives the time of the last count, because this page is not live. When we first opened it in the morning, it still showed 68 records and 10 leads, although we had added dozens of leads the evening before. The words “Calculation In Progress” were under the bar. We came back a little later and the correct figures were there, stamped 6:00 AM.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>So if you have just imported a sheet or deleted old leads, do not trust the number you see in that minute. Open the page again later and read the time first.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">What counts towards the 5,000 records in Zoho CRM</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Scroll down to Usage Details and you get the list by module. This is the part that surprises people.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":678,"sizeSlug":"full","linkDestination":"none","lightbox":{"enabled":true}} -->
+<figure class="wp-block-image size-full"><img src="images/data-storage-usage-by-module.png" alt="Usage Details table on the Zoho CRM storage page listing records used by leads, deals, tasks, meetings and notes" class="wp-image-678"/><figcaption class="wp-element-caption">Every module draws from the same 5,000 records, and notes are in the list too.</figcaption></figure>
+<!-- /wp:image -->
+
+<!-- wp:table -->
+<figure class="wp-block-table"><table><thead><tr><th>Module</th><th>Records in our account</th><th>Space shown</th></tr></thead><tbody><tr><td>Leads</td><td>57</td><td>114 KB</td></tr><tr><td>Deals</td><td>15</td><td>30 KB</td></tr><tr><td>Accounts</td><td>15</td><td>30 KB</td></tr><tr><td>Tasks</td><td>14</td><td>28 KB</td></tr><tr><td>Contacts</td><td>10</td><td>20 KB</td></tr><tr><td>Meetings</td><td>9</td><td>18 KB</td></tr><tr><td>Notes</td><td>6</td><td>6 KB</td></tr><tr><td>Calls</td><td>2</td><td>4 KB</td></tr><tr><td>Total</td><td>128</td><td>250 KB</td></tr></tbody></table></figure>
+<!-- /wp:table -->
+
+<!-- wp:paragraph -->
+<p>Add up the middle column and you get exactly the 128 that the meter had taken away. Less than half of it was leads.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Does a short note use a full record?</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Yes, going by our numbers. A note takes 1 KB of space and a lead takes 2 KB, so you might expect a note to cost half. The total only comes to 128 if each of the six notes is counted as one full record. “Called, no answer” costs as much as a new customer.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Does a new Zoho account start at zero?</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Ours did not. Zoho places some example entries in a new account so that the screens are not blank, and they are counted like everything else. That is why the page was already showing 68 before our own work appeared in it.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">How many records one shop enquiry really takes</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Open any lead and look at the list on its left side. The small numbers there tell you what is attached to it.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":679,"sizeSlug":"full","linkDestination":"none","lightbox":{"enabled":true}} -->
+<figure class="wp-block-image size-full"><img src="images/one-enquiry-note-and-task-record-count.png" alt="Lead page in Zoho CRM with one note and one open task, which together use three records" class="wp-image-679"/><figcaption class="wp-element-caption">One enquiry with a note and a task. That is three records, not one.</figcaption></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>Rakesh Patil asked for bathroom tiles for a new showroom. We saved the enquiry, wrote a note after the call and set a task to send the quote. One customer, three records, all in the first hour.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Here is what that habit does over time, if you use the same steps for every enquiry:</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:table -->
+<figure class="wp-block-table"><table><thead><tr><th>How you work</th><th>Records for each enquiry</th><th>Enquiries before 5,000 is full</th></tr></thead><tbody><tr><td>Lead only</td><td>1</td><td>5,000</td></tr><tr><td>Lead, one note, one task</td><td>3</td><td>About 1,660</td></tr><tr><td>Lead, two notes, one task, one call</td><td>5</td><td>1,000</td></tr><tr><td>Lead, four notes, two tasks, one call</td><td>8</td><td>625</td></tr></tbody></table></figure>
+<!-- /wp:table -->
+
+<!-- wp:paragraph -->
+<p>A tile shop with eight enquiries a day, six days a week, gets around 200 a month. At five records each, the free plan lasts about five months. At two records each, it lasts a year. The customers are the same. Only the way of writing them down is different.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Read this before you click Untouched Records in Zoho storage</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Beside the meter there is a yellow box that says how many records you can free. Click <strong>Show</strong> and it splits into Recycle Bin, Junk and Untouched Records, each with a delete icon.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Zoho explains Untouched Records as records with no activity for the last 3 months. Our account was one day old. It still listed 70 of them.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":680,"sizeSlug":"full","linkDestination":"none","lightbox":{"enabled":true}} -->
+<figure class="wp-block-image size-full"><img src="images/untouched-records-open-tasks-warning.png" alt="Untouched Records box in Zoho CRM storage listing 45 leads and 14 tasks from a one-day-old account" class="wp-image-680"/><figcaption class="wp-element-caption">A one-day-old account with 70 “untouched” records, open tasks included.</figcaption></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>All 14 tasks were in that list, including a call back to a customer that was due the same day. So were 45 of our 57 leads, 9 meetings and 2 calls.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>We did not click the delete icon, and we suggest you do not either until you have looked inside. Zoho's help page says this clean-up removes the records permanently. One click there could take away this week's follow-ups.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>The other two lines are easier to judge. Junk means leads you have marked as junk yourself. Recycle Bin means things you have already deleted once.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">How to stay under the Zoho CRM free record limit without losing customers</h2>
+<!-- /wp:heading -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Put first details in the Description box</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Description is a part of the lead, so filling it costs nothing extra. Size, budget, area and brand can all go there when you create the lead. Keep notes for what happens later.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Add to the last note instead of starting a new one</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>If you call the same person three times in a week, edit the note and add a line with the date. Three calls then use one record, not three.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Create a task only when there is a date to keep</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>“Send quote on Tuesday” deserves a task. “Interested customer” does not. Lead Status already does that job without using a record.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Export old enquiries, check the file, then delete</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Once or twice a year, filter the leads that are lost or very old. Export them, open the file and check that the phone numbers are in it. Only then delete them from the CRM.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Remember the recycle bin</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Deleting alone does not bring the number down, since the page says the total includes what is in the recycle bin. Zoho keeps deleted records there for 60 days and then removes them for good. You can clear them sooner if you are sure, but after that there is no way back.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">How we checked the Zoho CRM free record limit</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>We read these figures on the morning of 14 December, in our own account on the India data centre, the day after it moved to the free plan. We compared the module list with a separate count of the records in the account. Deals, accounts, contacts, tasks and notes matched. Leads showed one more on the storage page than in our own count, and we could not find out why.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>We did not fill the account to 5,000, so we have not seen the message that appears at that point. Zoho's page on <a href="https://help.zoho.com/portal/en/kb/crm/manage-crm-data/storage-space/articles/manage-data-storage" target="_blank" rel="noopener">managing data storage</a> gives the 5,000 figure for the free plan but does not describe what happens when it is full. We also did not delete anything to test the clean-up. The 60-day rule comes from Zoho's page on the <a href="https://help.zoho.com/portal/en/kb/crm/manage-crm-data/recycle-bin/articles/recycle-bin" target="_blank" rel="noopener">recycle bin</a>. Our <a href="https://bbusiness.online/editorial-policy/" target="_blank" rel="noopener">editorial policy</a> explains how we update a page when a vendor changes its rules.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Zoho CRM free record limit: questions from small shops</h2>
+<!-- /wp:heading -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Is the 5,000 limit for each user or for the whole account?</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>It is for the whole account. The storage page shows one meter for the organisation. If three people share the free plan, they share the same 5,000 records too.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Do photos and attached files use up the 5,000 records?</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>They are measured on a different tab. The Storage page has separate tabs for Data Storage, File Storage and Email Storage. A site photo attached to a lead goes under files, so it does not compete with your leads in the record list.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Will a big import push a small shop over the limit?</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>It can use a large part in one go, because every row becomes a record. Before you import an old sheet, remove the repeated rows and the people you will never call again. A sheet of 2,000 names takes 40 percent of the plan before anybody has written a single note.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">When is it worth paying for more records?</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Pay when the records are real customers you still speak to, not old tasks and one-line notes. Zoho's plan screen showed 100,000 records for the Standard plan when we checked. Clean up first, wait for the page to count again, and then see how many months you have left.</p>
+<!-- /wp:paragraph -->

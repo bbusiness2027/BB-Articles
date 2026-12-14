@@ -1,0 +1,236 @@
+<!-- wp:heading {"level":1} -->
+<h1 class="wp-block-heading">Zoho Web Form Leads Not Showing in Leads: They Are Waiting in Approve Leads</h1>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>When Zoho web form leads are not showing in your Leads list, the form has often done its job. The visitor saw the thank-you message, Zoho counted the submission, and the enquiry is sitting on a separate page called Approve Leads. Nothing in the normal list tells you it is there.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>We connected a quote form for a Pune tile supplier to the CRM, sent two requests through it and followed them. Both got the thank-you message. Neither reached the Leads list until somebody pressed Approve.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>Quick answer:</strong> open Leads, click the three dots at the top right, choose <strong>Approve Leads</strong>, tick the request and press <strong>Approve</strong>. To stop the wait on future enquiries, edit the form under Setup &gt; Channels &gt; Webforms and clear <strong>Request for Approval</strong>.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Zoho web form leads not showing: compare submissions with leads first</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Before you touch the website, find out which side is at fault. Go to Setup, then Channels, then Webforms. Each form has a row with two figures side by side: Submissions and Leads.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":653,"sizeSlug":"full","linkDestination":"none","lightbox":{"enabled":true}} -->
+<figure class="wp-block-image size-full"><img src="images/web-form-two-submissions-zero-leads.png" alt="Zoho web form leads not showing, with 2 submissions out of 4 visits beside 0 leads for a tile quote form" class="wp-image-653"/><figcaption class="wp-element-caption">Two people sent the form. The Leads figure beside them is still zero.</figcaption></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>Our form had four visits, two submissions and no leads. That one row settles the argument between you and whoever built the site. The page works, the code works, and Zoho received both people. The enquiries stopped inside the CRM.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:table -->
+<figure class="wp-block-table"><table><thead><tr><th>What the Webforms row shows</th><th>Where the problem is</th><th>Go to</th></tr></thead><tbody><tr><td>Submissions rising, Leads at zero</td><td>Inside the CRM, at the approval step</td><td>Approve Leads</td></tr><tr><td>Visits rising, Submissions at zero</td><td>On the web page, usually the form code</td><td>The WordPress section below</td></tr><tr><td>Everything at zero</td><td>The page is not loading this form</td><td>Check that the right form is embedded</td></tr><tr><td>Both figures rising, list still looks empty</td><td>Your list view is hiding them</td><td>Switch to All Leads</td></tr></tbody></table></figure>
+<!-- /wp:table -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Open Approve Leads from the three dots in your Leads list</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>The page is easy to miss because it is not a tab or a list view. It is inside the menu of bulk actions, between Mass Email and Deduplicate Leads.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list {"ordered":true} -->
+<ol class="wp-block-list"><!-- wp:list-item -->
+<li>Open <strong>Leads</strong>.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Click the three dots beside the Create Lead button.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Choose <strong>Approve Leads</strong>.</li>
+<!-- /wp:list-item --></ol>
+<!-- /wp:list -->
+
+<!-- wp:image {"id":654,"sizeSlug":"full","linkDestination":"none","lightbox":{"enabled":true}} -->
+<figure class="wp-block-image size-full"><img src="images/leads-list-approve-leads-menu-missing-form-leads.png" alt="Approve Leads in Zoho CRM marked in the three dots menu, while the leads list still shows 8 records" class="wp-image-654"/><figcaption class="wp-element-caption">Approve Leads is in the three dots menu. The list still counts 8 records.</figcaption></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>Look at the total at the bottom of that screen. The saved view collects phone numbers starting with 020, the Pune code. It still said 8 after both requests, although one of them carried an 020 number and belonged there. A filtered list cannot show a lead that has not been let in yet.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Unique, Duplicate or Invalid: read the right approval list</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>The Lead Approval page opens with two dropdowns. The second one matters. It starts on <strong>Unique Leads</strong> and also offers <strong>Duplicate Leads</strong> and <strong>Leads with invalid entries</strong>. If the first list is empty, check the other two before deciding the enquiry is lost.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":655,"sizeSlug":"full","linkDestination":"none","lightbox":{"enabled":true}} -->
+<figure class="wp-block-image size-full"><img src="images/web-form-requests-held-in-lead-approval.png" alt="Zoho Approve Leads page listing two web form leads under Unique Leads, one with call after 6 pm as its phone" class="wp-image-655"/><figcaption class="wp-element-caption">Both requests are under Unique Leads, even the one with words in the phone box.</figcaption></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>Both of our requests were under Unique Leads, including the one where the visitor typed “call after 6 pm” in the phone box. Zoho's help page explains the difference: <a href="https://help.zoho.com/portal/en/kb/crm/troubleshooting/articles/troubleshooting-webforms" target="_blank" rel="noopener">a validation rule is what sends a record to invalid entries</a>. Our account had no such rule on Phone, so the words were accepted as they were.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:table -->
+<figure class="wp-block-table"><table><thead><tr><th>Approval list</th><th>Why an enquiry lands there</th><th>What to do</th></tr></thead><tbody><tr><td>Unique Leads</td><td>The form has Request for Approval switched on</td><td>Approve it, or switch the setting off</td></tr><tr><td>Duplicate Leads</td><td>A field marked as unique already holds the same value</td><td>Compare it with the existing lead first</td></tr><tr><td>Leads with invalid entries</td><td>The entry breaks a validation rule you created</td><td>Correct the value, or loosen the rule</td></tr></tbody></table></figure>
+<!-- /wp:table -->
+
+<!-- wp:paragraph -->
+<p>There is one catch in the second row. The same help page says duplicates on a unique field go to approval even when lead approval is disabled. Turning the setting off does not mean you can forget the page. The <a href="https://www.zoho.com/crm/complete-feature-list.html" target="_blank" rel="noopener">edition table</a> lists no unique fields for the free plan, so a free account is mostly concerned with the first row.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Approve one web form lead and check that it reached the list</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Tick the box beside the request and press <strong>Approve</strong> under the table. We approved the home stay and left the snack shop waiting, to see exactly what changes.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":656,"sizeSlug":"full","linkDestination":"none","lightbox":{"enabled":true}} -->
+<figure class="wp-block-image size-full"><img src="images/leads-list-after-web-form-lead-approved.png" alt="Approved Zoho web form lead in the first row of the leads list, with a 14 December task tag and 9 total records" class="wp-image-656"/><figcaption class="wp-element-caption">After one approval the total moves from 8 to 9, and the new lead has its task tag.</figcaption></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>The list went from 8 to 9 at once, and the 020 number placed the lead in the Pune view without any sorting. Three details are worth knowing before you approve a long queue:</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li><strong>Created Time keeps the original moment.</strong> Our lead shows 09:03 PM, when the visitor sent the form, not 09:09 PM, when it was approved. Sort by Created Time and a lead approved today can appear far down the list.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>Lead Source was empty.</strong> Zoho did not fill it in for us. If you want to count website enquiries later, set that field on the form.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>The first name was blank.</strong> The form asked only for a last name, because that is the one Zoho insists on. Add First Name if your team greets people by it.</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Stop new website enquiries from waiting for approval</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Approval is a choice made when the form was built. Zoho's setup guide says that if Request for Approval is not selected, <a href="https://help.zoho.com/portal/en/kb/crm/connect-with-customers/webforms/articles/set-up-web-forms" target="_blank" rel="noopener">records are added directly to the module</a>.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list {"ordered":true} -->
+<ol class="wp-block-list"><!-- wp:list-item -->
+<li>Approve everything already waiting.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Go to <strong>Setup &gt; Channels &gt; Webforms</strong> and open the form.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Move to the form details step and clear <strong>Request for Approval</strong>.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Save, then copy the fresh form code to your website. Zoho says changes to a form need the newly generated code.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Send one request yourself and look for it in All Leads.</li>
+<!-- /wp:list-item --></ol>
+<!-- /wp:list -->
+
+<!-- wp:paragraph -->
+<p>Should you switch it off? For a shop with a few enquiries a day, yes. A customer asking for a price will have called someone else by the time a weekly check happens. Keep approval on if the form attracts junk, and give one named person the job of clearing the page every morning.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">The WordPress fault that looks the same but never reaches approval</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>We met a second problem on the way, and it deserves its own warning. On the first attempt the visitor pressed Submit, the page reloaded, and no thank-you message appeared. Approve Leads was empty too.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>The cause was the website. Zoho's form code contains a script that uses two ampersands together. WordPress rewrote them when it displayed the page:</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:code -->
+<pre class="wp-block-code"><code>Zoho's code:          &amp;&amp;
+What WordPress sent:  &amp;#038;&amp;#038;</code></pre>
+<!-- /wp:code -->
+
+<!-- wp:paragraph -->
+<p>A browser cannot run the second version, so the whole script stopped and the form sent its answers back to the website instead of to Zoho. To check yours, open the page, view its source and search for <code>#038;#038;</code> or <code>&amp;#038;&amp;#038;</code> near the form. If you find it, the script needs to be loaded in a way WordPress does not rewrite. Loading the script from an encoded source, so there were no ampersands left to rewrite, fixed ours. After that, the same form showed the thank-you message and both requests arrived.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Still no lead? Four other settings to check</h2>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li><strong>Form location address.</strong> Zoho accepts the form only from the address you entered, and its help page warns that even http in place of https can cause trouble.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>Double opt-in.</strong> If it is on, the record arrives only after the visitor confirms by email. Many never do.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>Spam detection.</strong> Entries above the spam threshold are held for a manual look.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>The list view itself.</strong> Choose All Leads, or search for the last name, before blaming the form.</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:paragraph -->
+<p>The account used here was in its 15-day trial when these screens were taken. The free plan keeps one web form each for Leads and Contacts, so a small shop should plan one good enquiry form instead of several.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Questions about missing web form leads</h2>
+<!-- /wp:heading -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Why did the customer get a thank-you message if the lead is not in Zoho?</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>The message only confirms that Zoho received the form. It appears before approval, so the visitor has no idea that the enquiry is being held. Check Approve Leads under the three dots in the Leads tab.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Does Zoho delete leads that nobody approves?</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>We found no time limit in the two help pages linked here, and our second request stayed in the queue after the first was approved. The Delete button sits right beside Approve, though, so read the ticked rows before you press either one.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Will turning off approval release the leads already waiting?</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Do not count on it. We have not tested it, and the setting is described as applying to records coming through the form. Approve the waiting ones first, then change the form.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Can I approve several web form leads together?</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Yes. The table has a tick box for each row and one in the heading for the whole page. Change the rows per page at the bottom if the queue is long, and check for junk before approving everything.</p>
+<!-- /wp:paragraph -->
