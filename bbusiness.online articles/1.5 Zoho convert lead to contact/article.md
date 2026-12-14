@@ -25,7 +25,7 @@ Those new names belong to the Leads module only. After conversion the same detai
 
 Read the last two rows again. The student's own contact has neither the subject nor the fee.
 
-![Zoho CRM account page for a school with a student's fee of Rs. 2,650 shown as Annual Revenue]()
+![Zoho CRM account page for a school with a student's fee of Rs. 2,650 shown as Annual Revenue](https://bbusiness.online/wp-content/uploads/2026/12/zoho-crm-account-lead-monthly-fee-saved-as-annual-revenue.png)
 
 *The fee left the student and arrived on the school as its annual revenue.*
 
@@ -42,13 +42,13 @@ Zoho suggests a deal name and leaves the rest to you. The suggested name is the 
 5. Replace the **Deal Name** with the student's name and class.
 6. Choose a **Closing Date**, pick the stage, then press **Convert**.
 
-![Zoho CRM Convert Lead page with the deal box ticked, 2900 typed as amount and the student named in Deal Name]()
+![Zoho CRM Convert Lead page with the deal box ticked, 2900 typed as amount and the student named in Deal Name](https://bbusiness.online/wp-content/uploads/2026/12/zoho-crm-convert-lead-page-deal-amount-and-name.png)
 
 *Amount starts empty and Deal Name starts as the school. Both were typed over here.*
 
 For Ritika we accepted what Zoho offered and filled in only the closing date. The result was a deal called Saraswati Vidya Mandir with no amount in it.
 
-![Zoho CRM deal named after a school with Expected Revenue empty and two notes in the related list]()
+![Zoho CRM deal named after a school with Expected Revenue empty and two notes in the related list](https://bbusiness.online/wp-content/uploads/2026/12/zoho-crm-deal-after-lead-conversion-without-amount.png)
 
 *Two notes and both tasks came across. The fee did not.*
 
@@ -58,7 +58,7 @@ For Sharvil, the third student, we followed all six steps. That deal came out as
 
 Ayaan goes to the same school as Ritika. When we converted that enquiry, Zoho noticed that the account already existed and asked what to do.
 
-![Zoho CRM Convert Lead page saying a similar account already exists, with Add to existing Account and Create New Account options]()
+![Zoho CRM Convert Lead page saying a similar account already exists, with Add to existing Account and Create New Account options](https://bbusiness.online/wp-content/uploads/2026/12/zoho-crm-convert-lead-add-to-existing-account.png)
 
 *Zoho asks only when the spelling matches an account you already have.*
 
@@ -85,7 +85,7 @@ Since notes always travel, they are the safest place for details that have no pr
 
 The place that decides all this is called Lead Conversion Mapping. There is a link to it on the right side of the Convert Lead page. You can also go to **Setup > Modules and Fields > Leads** and look for it there. Each lead field has three lists beside it, for Account, Contact and Deal.
 
-![Zoho CRM Lead Conversion Mapping rows with Monthly Fee joined to Annual Revenue and None in the next two lists]()
+![Zoho CRM Lead Conversion Mapping rows with Monthly Fee joined to Annual Revenue and None in the next two lists](https://bbusiness.online/wp-content/uploads/2026/12/zoho-crm-lead-conversion-mapping-monthly-fee-annual-revenue.png)
 
 *The three lists in each row are Account, Contact and Deal, from left to right.*
 
@@ -110,7 +110,7 @@ After conversion the enquiry leaves your normal lead lists. If you open its old 
 4. Tick the fields you are missing. We ticked Monthly Fee and Subject.
 5. Press **Save**.
 
-![Zoho CRM Converted Leads view listing three leads with Monthly Fee and Subject columns added]()
+![Zoho CRM Converted Leads view listing three leads with Monthly Fee and Subject columns added](https://bbusiness.online/wp-content/uploads/2026/12/zoho-crm-converted-leads-view-monthly-fee-subject.png)
 
 *Once the two columns were added, the missing 1,700 and Maths were there.*
 
