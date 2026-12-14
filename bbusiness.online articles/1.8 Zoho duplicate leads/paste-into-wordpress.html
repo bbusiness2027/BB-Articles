@@ -1,0 +1,401 @@
+<!-- wp:heading {"level":1} -->
+<h1 class="wp-block-heading">Zoho CRM Duplicate Leads: Find and Merge Repeats, Fix Blank Phone Numbers and Delete Old Leads</h1>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Zoho CRM duplicate leads usually come from one ordinary moment: the same parent calls twice, or the same Excel sheet is loaded twice. In our tuition centre list, two students were entered twice after a second import. Each copy had a different fee, a different subject and its own notes.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>We cleaned that list on the free plan. One pair was merged fully, and a second pair was taken up to the last button. Below are the steps, the values that survived, and the one action in this job that has no way back.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>Quick answer:</strong> open one of the repeated leads, click the three dots, and choose <strong>Find and Merge Duplicates</strong>. Tick the copies, click <strong>Next</strong>, choose the value to keep on each line, then click <strong>Merge</strong>. Notes and tasks move to the lead that stays. The merge cannot be undone.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Zoho CRM merge duplicates on the free plan: what is included and what is paid</h2>
+<!-- /wp:heading -->
+
+<!-- wp:table -->
+<figure class="wp-block-table"><table><thead><tr><th>Cleaning job</th><th>Free plan</th><th>Where it is</th></tr></thead><tbody><tr><td>Merge copies of one lead</td><td>Yes</td><td>Three dots on the lead page</td></tr><tr><td>Scan the whole list for repeats</td><td>No</td><td>Deduplicate, on higher plans</td></tr><tr><td>Stop a repeated phone number while saving</td><td>No</td><td>Unique Fields, on paid plans</td></tr><tr><td>Find leads with no phone number</td><td>Yes</td><td>Filter on the Leads list</td></tr><tr><td>Change one field on many leads</td><td>Yes</td><td>Mass Update</td></tr><tr><td>Delete many leads together</td><td>Yes</td><td>Mass Delete</td></tr><tr><td>Bring back a deleted lead</td><td>Yes, for 60 days</td><td>Recycle Bin in Setup</td></tr></tbody></table></figure>
+<!-- /wp:table -->
+
+<!-- wp:paragraph -->
+<p>So the free plan can merge repeats, but it will not go looking for them. You have to know which lead to open. Zoho lists the plan differences on its <a href="https://www.zoho.com/crm/complete-feature-list.html" target="_blank" rel="noopener">feature comparison page</a>.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Find and Merge Duplicates in Zoho CRM: where the option is</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>The option is not in the menu above the Leads list. We looked there first and found Mass Delete, Mass Update and Export, but nothing about duplicates. It sits inside each lead.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list {"ordered":true} -->
+<ol class="wp-block-list"><!-- wp:list-item -->
+<li>Open <strong>Leads</strong> and click the name of the repeated customer.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Click the three dots at the top right, next to <strong>Edit</strong>.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Click <strong>Find and Merge Duplicates</strong>.</li>
+<!-- /wp:list-item --></ol>
+<!-- /wp:list -->
+
+<!-- wp:paragraph -->
+<p><!-- wp:image {"lightbox":{"enabled":true},"id":707,"sizeSlug":"full","linkDestination":"none"} -->
+<figure class="wp-block-image size-full"><img src="https://bbusiness.online/wp-content/uploads/2026/12/zoho-crm-find-and-merge-duplicates-option.png" alt="Zoho CRM lead page for Zoya Inamdar with the three dots menu open on Find and Merge Duplicates" class="wp-image-707"/><figcaption class="wp-element-caption">The option is inside the lead, not above the Leads list.</figcaption></figure>
+<!-- /wp:image --></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>If the option is missing for a staff member, their profile may not allow it. An administrator can check the permissions of that profile in Setup.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Zoho CRM duplicate search criteria: name, school and phone</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Zoho fills the search for you from the lead you opened. For Zoya it filled first name, last name, school and phone. Email and mobile had no value, so they stayed on None.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><!-- wp:image {"lightbox":{"enabled":true},"id":708,"sizeSlug":"full","linkDestination":"none"} -->
+<figure class="wp-block-image size-full"><img src="https://bbusiness.online/wp-content/uploads/2026/12/zoho-crm-duplicate-search-criteria.png" alt="Find and Merge Duplicate page in Zoho CRM with first name, last name and school filled for Zoya Inamdar" class="wp-image-708"/><figcaption class="wp-element-caption">Zoho fills these lines from the lead you opened.</figcaption></figure>
+<!-- /wp:image --></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>The setting to notice is <strong>Match any of the criteria below</strong>. With “any”, every student from the same school appears, even if the name is different. Our search for Om Pardeshi returned five leads, and only two of them were Om. The other three simply went to Sanskar High School.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>For a short list, keep “any” and tick only the right names.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>For a long list, remove the School or Company line with the red minus sign.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Never tick everything in the results. These are possible matches, not confirmed ones.</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:paragraph -->
+<p><!-- wp:image {"lightbox":{"enabled":true},"id":709,"sizeSlug":"full","linkDestination":"none"} -->
+<figure class="wp-block-image size-full"><img src="https://bbusiness.online/wp-content/uploads/2026/12/zoho-crm-merge-duplicate-leads-select-records.png" alt="Two Zoya Inamdar leads ticked under Matching Records in Zoho CRM, with Riya Kamble left unticked" class="wp-image-709"/><figcaption class="wp-element-caption">Riya is listed only because she goes to the same school.</figcaption></figure>
+<!-- /wp:image --></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>According to <a href="https://help.zoho.com/portal/en/kb/crm/manage-crm-data/duplication-management/articles/merge-duplicate-record" target="_blank" rel="noopener">Zoho's merge help page</a>, you can merge up to three records at a time. For four copies, merge three first and then merge the result with the last one.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Zoho CRM duplicate phone number not found: spaces and dashes matter</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Here is the trap. Zoya's number was saved as 020-5407 9152 on one lead and 02054079152 on the other. Any person can see it is one number. Zoho compared the text.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>We removed every line except Phone and searched again. Only one Zoya came back.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><!-- wp:image {"lightbox":{"enabled":true},"id":710,"sizeSlug":"full","linkDestination":"none"} -->
+<figure class="wp-block-image size-full"><img src="https://bbusiness.online/wp-content/uploads/2026/12/zoho-crm-duplicate-phone-number-not-found.png" alt="Zoho CRM duplicate search by phone 020-5407 9152 showing one record, though two leads have that number" class="wp-image-710"/><figcaption class="wp-element-caption">The second lead has the same number without the dash, so it is missed.</figcaption></figure>
+<!-- /wp:image --></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>This is how a repeat stays hidden when the name is also spelled differently, such as Zoya and Zoaya. Two ways around it:</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list {"ordered":true} -->
+<ol class="wp-block-list"><!-- wp:list-item -->
+<li>Change the condition beside Phone from <strong>starts with</strong> to <strong>ends with</strong>, and type only the last four digits. Numbers written as 5407 9152 and 54079152 both end in 9152.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Choose one way of writing numbers and use it everywhere. We suggest digits only, with the first zero, because nobody has to remember where the dash goes.</li>
+<!-- /wp:list-item --></ol>
+<!-- /wp:list -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Zoho CRM merge leads: choosing the fee, class and phone to keep</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>After <strong>Next</strong>, Zoho shows both copies side by side. Tick <strong>Show Conflicts Only</strong> at the top right. The long list of fields shrinks to the lines that differ.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><!-- wp:image {"lightbox":{"enabled":true},"id":711,"sizeSlug":"full","linkDestination":"none"} -->
+<figure class="wp-block-image size-full"><img src="https://bbusiness.online/wp-content/uploads/2026/12/zoho-crm-merge-leads-choose-values.png" alt="Deduplicate Leads page in Zoho CRM comparing class, fee, phone and subject of two copies of one lead" class="wp-image-711"/><figcaption class="wp-element-caption">Record 1 is selected on every line until you change it.</figcaption></figure>
+<!-- /wp:image --></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>The left column is the lead you will have at the end. <strong>Record 1</strong> was already chosen on every line, so a quick click on Merge keeps all its values. In both our pairs Record 1 was the older lead. That means the old fee of Rs. 2,750 would stay and the new fee of Rs. 2,850 would be lost.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Go line by line:</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li><strong>Fee, class, subject:</strong> usually the newer copy is right. Select it on that line.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>Parent name, address:</strong> keep the copy that has a value. An empty circle with nothing beside it means that copy is blank.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>Phone:</strong> keep the number in your chosen style.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>Description:</strong> only one can stay. If both matter, cancel, copy one into a note, and start again.</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:paragraph -->
+<p><strong>Select All</strong> beside a record name picks every value from that copy. Use it only when one copy is better on every line.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Zoho CRM merge cannot be undone: the warning before the last click</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Clicking <strong>Merge</strong> opens one more box. It says attachments, leads and notes will move to the master lead, and that the action cannot be undone.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><!-- wp:image {"lightbox":{"enabled":true},"id":712,"sizeSlug":"full","linkDestination":"none"} -->
+<figure class="wp-block-image size-full"><img src="https://bbusiness.online/wp-content/uploads/2026/12/zoho-crm-merge-records-cannot-be-undone.png" alt="Merge Records box in Zoho CRM saying notes will be transferred and the merge action cannot be undone" class="wp-image-712"/><figcaption class="wp-element-caption">This is the last chance to cancel.</figcaption></figure>
+<!-- /wp:image --></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Take that second point seriously. After merging Om's two leads we opened the Recycle Bin within a few minutes, and the removed copy was not there. A lead you delete can wait in the bin. The copy that disappears in a merge did not.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Before the last click, check two things. Is it truly the same person, or two students with one family phone number? Have you saved any value that will not be kept? If you are unsure, click <strong>Cancel</strong>. We did that for Zoya, and both leads stayed as they were.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Notes and tasks after merging two leads in Zoho CRM</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>To test this, we put one note on each copy of Om and one open task on the newer copy. Then we merged them, keeping the old parent name with the new fee and subject.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><!-- wp:image {"lightbox":{"enabled":true},"id":713,"sizeSlug":"full","linkDestination":"none"} -->
+<figure class="wp-block-image size-full"><img src="https://bbusiness.online/wp-content/uploads/2026/12/zoho-crm-notes-after-merging-leads.png" alt="Om Pardeshi lead in Zoho CRM after a merge, showing 2 notes, 1 open activity and the merge in the Timeline" class="wp-image-713"/><figcaption class="wp-element-caption">Both notes and the open task are on the lead that stayed.</figcaption></figure>
+<!-- /wp:image --></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:table -->
+<figure class="wp-block-table"><table><thead><tr><th>Item</th><th>Before the merge</th><th>On the lead that stayed</th></tr></thead><tbody><tr><td>Notes</td><td>One on each copy</td><td>Both</td></tr><tr><td>Open task</td><td>Newer copy only</td><td>Moved across, same due date</td></tr><tr><td>Fee</td><td>Rs. 1,950 and Rs. 2,100</td><td>Rs. 2,100, as we chose</td></tr><tr><td>Subject</td><td>Science and Maths</td><td>Maths, as we chose</td></tr><tr><td>Created time</td><td>13 December and 14 December</td><td>13 December, the older one</td></tr></tbody></table></figure>
+<!-- /wp:table -->
+
+<!-- wp:paragraph -->
+<p>The Timeline also shows “Lead Updated using Find and Merge” with the time and the user. It does not list the values that were dropped. Science is no longer visible as Om's earlier subject, so a fact like that belongs in a note before you merge.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Find leads with no phone number in Zoho CRM</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>A lead without a number cannot be called, and it will not show up in a phone search for repeats. A filter finds them in a few seconds.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list {"ordered":true} -->
+<ol class="wp-block-list"><!-- wp:list-item -->
+<li>Open <strong>Leads</strong> and click <strong>Filter</strong>.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Type Phone in the filter search box and tick <strong>Phone</strong>.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Click the word <strong>is</strong> below it and choose <strong>is empty</strong>.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Click <strong>Apply Filter</strong>.</li>
+<!-- /wp:list-item --></ol>
+<!-- /wp:list -->
+
+<!-- wp:paragraph -->
+<p><!-- wp:image {"lightbox":{"enabled":true},"id":714,"sizeSlug":"full","linkDestination":"none"} -->
+<figure class="wp-block-image size-full"><img src="https://bbusiness.online/wp-content/uploads/2026/12/zoho-crm-filter-leads-without-phone-number.png" alt="Zoho CRM Leads filter set to Phone is empty, showing one student enquiry without a number" class="wp-image-714"/><figcaption class="wp-element-caption">One lead out of 39 had no number.</figcaption></figure>
+<!-- /wp:image --></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Our list of 39 leads had one: Diya Salvi, whose Excel cell held two numbers and a comment. <strong>Save filter</strong> keeps this check ready for next time.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Use the same filter to find numbers that lost their first zero. Choose <strong>starts with</strong> and type your area code without the zero. For Pune that is 20.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Zoho CRM mass update and mass delete for old leads</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Both tools are in the three dots menu above the Leads list. They work the same way: set a condition, click <strong>Search</strong>, tick leads, then act.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><!-- wp:image {"lightbox":{"enabled":true},"id":715,"sizeSlug":"full","linkDestination":"none"} -->
+<figure class="wp-block-image size-full"><img src="https://bbusiness.online/wp-content/uploads/2026/12/zoho-crm-mass-delete-leads-search.png" alt="Mass Delete page in Zoho CRM with School set to Abhinav English School and three leads found, none ticked" class="wp-image-715"/><figcaption class="wp-element-caption">Searching only lists the leads. Nothing is selected yet.</figcaption></figure>
+<!-- /wp:image --></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>We searched Mass Delete for one school and got three leads. Nothing is ticked at this stage and nothing is removed by searching. We stopped here, because all three were students we wanted to keep.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Two points before you use it:</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>The condition starts empty. It does not carry over the list you had open, so a delete page opened from “Student Enquiries” still needs its own condition.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Old does not mean useless. Last year's enquiry may be this year's admission. Use <strong>Mass Update</strong> to change the Lead Status to Lost Lead first, and delete only wrong or test entries.</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:paragraph -->
+<p>Take an export of the leads before any bulk delete. It is the simplest safety copy you can keep.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Zoho CRM Recycle Bin: 60 days to restore a deleted lead</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Open <strong>Setup</strong>, then <strong>Data Administration</strong>, then <strong>Recycle Bin</strong>.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><!-- wp:image {"lightbox":{"enabled":true},"id":716,"sizeSlug":"full","linkDestination":"none"} -->
+<figure class="wp-block-image size-full"><img src="https://bbusiness.online/wp-content/uploads/2026/12/zoho-crm-recycle-bin-60-days.png" alt="Recycle Bin page in Zoho CRM Setup stating that deleted records are stored for 60 days" class="wp-image-716"/><figcaption class="wp-element-caption">The bin was empty a few minutes after our merge.</figcaption></figure>
+<!-- /wp:image --></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>The page states its own rules. Deleted records stay for 60 days and are then removed permanently. Only users with an administrator profile can delete records from the bin. Staff can restore their own records. Notes and attachments cannot be restored in bulk while the lead they belong to is still in the bin, so restore the lead first.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Prevent duplicate leads in Zoho CRM free: a five minute weekly check</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Since the free plan will not stop a repeated phone number, the habit has to do it.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list {"ordered":true} -->
+<ol class="wp-block-list"><!-- wp:list-item -->
+<li>Before adding a lead, filter the list by Phone, choose <strong>ends with</strong>, and type the last four digits.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Load each Excel sheet once, and rename it with “done” after the import.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Write every phone number the same way.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Once a week, sort the Leads list by last name and look for neighbours with the same name.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Merge repeats the day you see them, while someone remembers which fee is right.</li>
+<!-- /wp:list-item --></ol>
+<!-- /wp:list -->
+
+<!-- wp:paragraph -->
+<p>If your list grows beyond what one person can read, the <a href="https://help.zoho.com/portal/en/kb/crm/manage-crm-data/duplication-management/articles/auto-merge-duplicates" target="_blank" rel="noopener">Deduplicate tool</a> on the higher plans compares the whole list for you.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">How we tested duplicate leads in Zoho CRM</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>We used a tuition centre's list of 40 leads on the free plan, India data centre. Two students had been imported twice, with changed fees and subjects. We added notes and a task to one pair, merged it, and read the remaining lead and its notes back from the CRM. The second pair was cancelled at the warning. For Mass Delete we ran the search only. We did not delete leads or restore anything from the bin, so the 60 day rule is quoted from Zoho's own page.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Zoho CRM duplicate leads: merging, contacts and recovery</h2>
+<!-- /wp:heading -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">How do I merge two leads in Zoho CRM?</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Open either lead, click the three dots, and choose <strong>Find and Merge Duplicates</strong>. Tick both leads, click <strong>Next</strong>, pick the values to keep and click <strong>Merge</strong>.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Can I undo a merge in Zoho CRM?</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>No. Zoho says so in the warning box, and the removed copy was not in our Recycle Bin afterwards. The only protection is an export or a note made before merging.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Why does Zoho CRM show leads that are not duplicates?</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>The search starts with “Match any of the criteria below”. One shared value, such as the same school or company, is enough to list a lead. Remove that line or change the setting to match all.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Does Zoho CRM free remove duplicates automatically?</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>No. The free plan merges leads that you select yourself. The Deduplicate option, which checks a whole module, belongs to the higher plans.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Can I merge a lead with a contact in Zoho CRM?</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Find and Merge works inside one module, so it compares leads with leads. If the person is already a contact, convert the lead and add it to that contact instead.</p>
+<!-- /wp:paragraph -->

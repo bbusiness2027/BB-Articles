@@ -12,6 +12,7 @@ Backup of every article with its images and SEO details. The number before the d
 | 1.4-part-1 | [Zoho CRM Free Custom Fields Are Locked: How a Tuition Centre Can Rename the Default Fields Instead](<bbusiness.online articles/1.4-part-1 Zoho free plan limits, custom fields/article.md>) | joined into 1.4, do not publish |
 | 1.4-part-2 | [Zoho CRM Free Record Limit: Why a Shop With 57 Leads Had Already Used 128 of Its 5,000 Records](<bbusiness.online articles/1.4-part-2 Zoho free plan limits, 5000 records/article.md>) | joined into 1.4, do not publish |
 | 1.5 | [Zoho CRM Convert Lead to Contact: What Happens to Notes, Tasks and Renamed Fields](<bbusiness.online articles/1.5 Zoho convert lead to contact/article.md>) | draft, ready to publish |
+| 1.8 | [Zoho CRM Duplicate Leads: Find and Merge Repeats, Fix Blank Phone Numbers and Delete Old Leads](<bbusiness.online articles/1.8 Zoho duplicate leads/article.md>) | draft, ready to publish |
 
 ## What is in each folder
 
